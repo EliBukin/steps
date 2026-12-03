@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steps GPS Route</title>
+<meta name="description" content="Бесплатный и простой инструмент для Android: ваши повседневные шаги, а также запись GPS и карта, чтобы находить дорогу в походах, велопоездках и поездках по бездорожью на 4x4, с офлайн-картами стран всего мира. Без аккаунта, а ваши шаги и поездки хранятся на телефоне.">
+<link rel="icon" type="image/png" href="icon-192.png">
+<!-- Source: docs/site/index.html on the main branch. Published to the gh-pages branch with
+     scripts/build-site.sh (see docs/RELEASING.md). Everything on this page is served from the
+     same site: no scripts, fonts, analytics or anything else from elsewhere. -->
+<style>
+  :root {
+    color-scheme: light dark;
+    --fg: #1b1c1a; --muted: #4c524e; --bg: #f7f8f5; --card: #e6ebe6; --line: #cfd8d1;
+    --accent: #1b6e5a; --accent-fg: #ffffff; --quote: #dcebe3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #e4e6e2; --muted: #b4bbb5; --bg: #141615; --card: #222624; --line: #353b37;
+      --accent: #8fd8bd; --accent-fg: #0d2a21; --quote: #1d2b25;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+  a { color: var(--accent); }
+  header { display: flex; align-items: center; gap: 16px; margin: 8px 0 20px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; }
+  .tagline { margin: 4px 0 0; color: var(--muted); }
+  h2 { font-size: 1.3rem; margin: 2.4rem 0 .8rem; }
+  blockquote { margin: 0 0 1.2rem; padding: 16px 20px; background: var(--quote);
+               border-left: 4px solid var(--accent); border-radius: 0 12px 12px 0; font-size: 1.05rem; }
+  blockquote p { margin: 0; }
+  .shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(190px, 1fr); gap: 12px;
+           overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 12px; margin: 0 -2px; }
+  .shots figure { margin: 0; scroll-snap-align: start; }
+  .shots img { display: block; width: 100%; height: auto; border-radius: 14px;
+               border: 1px solid var(--line); background: var(--card); }
+  .shots figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;
+              padding: 0; margin: 0; list-style: none; }
+  .features li { background: var(--card); border-radius: 14px; padding: 14px 16px; }
+  .features b { display: block; margin-bottom: 2px; }
+  ul.plain { padding-left: 1.2rem; }
+  ul.plain li { margin: .3rem 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 1rem 0 0; padding: 0; list-style: none; }
+  .links a { display: inline-block; padding: 10px 16px; border-radius: 999px; text-decoration: none;
+             background: var(--accent); color: var(--accent-fg); font-weight: 600; }
+  .links .secondary { background: var(--card); color: var(--fg); }
+  .get { margin: 0 0 1.4rem; }
+  .get a { display: inline-block; padding: 12px 22px; border-radius: 999px; text-decoration: none;
+           background: var(--accent); color: var(--accent-fg); font-weight: 700; font-size: 1.05rem; }
+  .langs { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 0; list-style: none; font-size: .95rem; }
+  .langs a { text-decoration: none; }
+  .langs [aria-current] { font-weight: 700; color: var(--fg); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line);
+           font-size: .85rem; color: var(--muted); }
+  footer p { margin: .5rem 0; }
+  @media (min-width: 900px) { .shots { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); overflow: visible; } }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Языки">
+<ul class="langs">
+  <li><a href="index.html" hreflang="en" lang="en">English</a></li>
+  <li><a href="index-he.html" hreflang="he" lang="he">עברית</a></li>
+  <li><a href="index-es.html" hreflang="es" lang="es">Español</a></li>
+  <li><a href="index-ru.html" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+  <li><a href="index-pt.html" hreflang="pt" lang="pt">Português</a></li>
+  <li><a href="index-de.html" hreflang="de" lang="de">Deutsch</a></li>
+</ul>
+</nav>
+<header>
+  <img src="icon-192.png" width="64" height="64" alt="">
+  <div>
+    <h1>Steps GPS Route</h1>
+    <p class="tagline">Бесплатный и простой инструмент для Android: ваши повседневные шаги, а также запись GPS и карта, чтобы находить дорогу в походах, велопоездках и поездках по бездорожью на 4x4.</p>
+  </div>
+</header>
+
+<p class="get"><a href="https://play.google.com/store/apps/details?id=bukin.stepsgpsroute">Доступно в Google Play</a></p>
+
+<blockquote>
+  <p>Я сделал это приложение, потому что мне был нужен надёжный, простой и бесплатный инструмент: такой, который следит за моим повседневным движением, считая шаги, записывает мой маршрут и помогает мне ориентироваться и находить дорогу, когда я в походе или еду по бездорожью на 4x4. Это не спортивное приложение, а просто полезный инструмент.</p>
+</blockquote>
+
+<div class="shots" role="list">
+  <figure role="listitem"><img src="screenshots/ru/trip-map.webp" width="540" height="960" alt="Поход на карте, окрашенный по скорости, с четырьмя метками и двумя остановками, у которых видно, сколько они длились"><figcaption>Поход, окрашенный по скорости, с метками и остановками.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/ru/bike-ride.webp" width="540" height="960" alt="Велопоездка по Иерусалиму на карте, окрашенная по скорости, со значком велосипеда рядом с её датой"><figcaption>Велопоездка: от прогулки её отличают ваши шаги.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/ru/offline-maps.webp" width="540" height="960" alt="Настройки, «Офлайн-карты»: карта Израиля на телефоне и страны Африки для скачивания, у каждой указан размер"><figcaption>Офлайн-карты стран всего мира.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/ru/today.webp" width="540" height="960" alt="«Сегодня»: шаги за день в полностью заполненном кольце при цели 5&nbsp;000, а также шаги на тренировках, повседневные шаги и сумма за эту неделю"><figcaption>Шаги за сегодня и ваша цель.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/ru/trip-details.webp" width="540" height="960" alt="«О поездке»: расстояние, длительность, время, время в движении, подъём и спуск, макс. скорость и график высоты над картой похода"><figcaption>Сведения о поездке и график высоты.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/ru/trip-cut.webp" width="540" height="960" alt="«Часть поездки»: поездка на машине в конце похода выбрана двумя ползунками и выделена жирным синим на карте, с кнопками «Удалить часть» и «Сохранить как новую поездку»"><figcaption>Вырежьте часть или сохраните её как новую поездку.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/ru/map-tab.webp" width="540" height="960" alt="Вкладка «Карта»: ваше положение на импортированном маршруте GPX, его путевые точки, сколько вы уже прошли и сколько осталось"><figcaption>Следуйте по маршруту GPX онлайн или офлайн.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/ru/stats-trips.webp" width="540" height="960" alt="«Итоги», раздел «GPS-поездки»: прогулки, велопоездки и автопоездки, у каждой — количество поездок, время, расстояние и средняя скорость"><figcaption>Прогулки, велопоездки и автопоездки считаются отдельно.</figcaption></figure>
+</div>
+
+<h2>Что оно умеет</h2>
+<ul class="features">
+  <li><b>Шаги за день</b>Шаги за сегодня в кольце относительно вашей цели, последние 7 дней и данные за всё время. Шаги берутся из Health Connect (Здоровье и спорт), сервиса Android; приложение только читает их.</li>
+  <li><b>GPS-поездки</b>Нажмите <i>Начать поездку</i> перед походом, велопоездкой или поездкой на машине. Приложение записывает ваш маршрут — пешком, на велосипеде или на скорости автомобиля — при выключенном экране, пока вы не нажмёте <i>Стоп</i>.</li>
+  <li><b>Метки</b>Отмечайте родник, развилку или смотровую площадку по пути: из приложения, из уведомления или с экрана блокировки, не разблокируя телефон.</li>
+  <li><b>Карта для активного отдыха</b>Тропы, вади и грунтовые дороги, вершины и затенение рельефа. Ваше положение с конусом компаса и карта, которая может поворачиваться вместе с вами. Записываемая поездка рисуется на ней по ходу движения.</li>
+  <li><b>Офлайн-карты всего мира</b>Скачайте страну или регион большой страны, и карта будет работать там без связи: тропы в цветах их маркировки, грунтовые дороги, тропинки и горизонтали. За пределами ваших карт вкладка «Карта» предлагает карту того места, где вы находитесь.</li>
+  <li><b>Каждая поездка на карте</b>Окрашена по скорости, с вашими метками, расстоянием, временем в движении, подъёмом, макс. скоростью и графиком высоты.</li>
+  <li><b>«Пешком», «Велосипед» или «Авто»</b>Приложение предлагает тип каждой поездки по её скорости и шагам, засчитанным во время движения, а вы можете его изменить. В итогах прогулки, велопоездки и автопоездки считаются отдельно.</li>
+  <li><b>Остановки</b>Перерыв от 7 минут показывается на карте поездки как одна остановка, с её длительностью. Он не добавляет ни расстояния, ни подъёма, ни времени в движении, так что долгий отдых не превращает дрейф GPS в ходьбу.</li>
+  <li><b>Вырезать часть поездки</b>Вырежьте часть из завершённой поездки, например дорогу домой на машине, если вы забыли остановить запись, или сохраните часть как отдельную поездку.</li>
+  <li><b>GPX</b>Поделитесь любой поездкой или сохраните её как файл GPX, чтобы открыть в других картографических и навигационных приложениях.</li>
+  <li><b>Маршруты из файлов GPX</b>Вам прислали запланированный поход или маршрут для 4x4? Откройте его в приложении и следуйте по нему на карте, онлайн или офлайн: видно, сколько пройдено и сколько осталось.</li>
+  <li><b>Километры или мили</b>Расстояния, скорости и высоты в километрах и метрах или в милях и футах, а даты и недели — как принято в вашей стране.</li>
+  <li><b>Сообщите, где вы</b>Одно нажатие на вкладке «Карта» вставляет ваше местоположение в виде ссылки на карту в WhatsApp, Telegram, SMS или письмо. Один раз: оно не обновляется.</li>
+</ul>
+
+<h2>Просто инструмент</h2>
+<ul class="plain">
+  <li><b>Не спортивное и не фитнес-приложение.</b> Никаких планов тренировок, наград, серий, рейтингов или ленты. Есть одна дневная цель по шагам, которую вы задаёте сами.</li>
+  <li><b>И не приложение для здоровья.</b> Оно не даёт советов по здоровью. Калории, «сожжённые бургеры» и другие забавные числа — приблизительные оценки.</li>
+  <li><b>Ваши данные хранятся на телефоне.</b> Без аккаунта. Ваши шаги, поездки и координаты никогда не отправляются мне. Если на телефоне включено резервное копирование, Android также сохраняет зашифрованную копию ваших поездок, импортированных маршрутов и настроек в вашем собственном аккаунте Google (но никогда не ваших шагов). Местоположение используется только во время записи поездки или пока открыта карта.</li>
+  <li><b>Немного рекламы.</b> Реклама Google показывается только на экранах «Итоги» и «История» и в списке поездок. Она никогда не видит ваших шагов, поездок и GPS-местоположения.</li>
+  <li><b>Бесплатно.</b> Платить не нужно, и ничего не заблокировано. Одна необязательная покупка, <i>Купите мне кофе</i> ($2.99, один раз, в настройках), отключает рекламу.</li>
+</ul>
+<p>Интернет используется только для карты (от OpenFreeMap, с затенением рельефа от Mapterhorn), для офлайн-карт (их списка и карт, которые вы запрашиваете, с собственного сервера карт приложения, maps.eli-bukin.com), для рекламы Google и для платёжной библиотеки Google Play (для покупки кофе). Я могу видеть записи о запросах к серверу карт, включая ваш IP-адрес (см. <a href="privacy-policy-ru.html">политику конфиденциальности</a>). В пределах области офлайн-карты интернет для карты совсем не нужен.</p>
+
+<h2>Полезно знать</h2>
+<ul class="plain">
+  <li><b>Android:</b> 8.0 или новее для поездок и карты; 14 или новее, с Health Connect, для шагов.</li>
+  <li><b>Языки:</b> английский, иврит (справа налево), испанский, русский, португальский и немецкий. Приложение следует языку телефона, а на Android 13 и новее в настройках телефона можно задать ему отдельный язык. Если язык телефона другой, приложение показывается на английском.</li>
+  <li><b>Долгие записи:</b> установите для приложения расход заряда батареи <i>Без ограничений</i>, чтобы Android его не останавливал. Если это всё же произойдёт, поездку можно продолжить.</li>
+</ul>
+
+<ul class="links">
+  <li><a href="https://play.google.com/store/apps/details?id=bukin.stepsgpsroute">Google Play</a></li>
+  <li><a class="secondary" href="privacy-policy-ru.html">Политика конфиденциальности</a></li>
+  <li><a class="secondary" href="terms-ru.html">Условия использования</a></li>
+</ul>
+
+<footer>
+  <p>На снимках экрана — выдуманные поездки по настоящим тропам и дорогам. Картографические данные © участники <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>; затенение рельефа © <a href="https://mapterhorn.com/attribution">Mapterhorn</a>.</p>
+  <p>Google Play является товарным знаком Google LLC.</p>
+  <p>На этой странице нет файлов cookie, скриптов и аналитики. Она размещена на GitHub Pages, где IP-адреса посетителей записываются в журналы в целях безопасности; см. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Заявление GitHub о конфиденциальности</a>.</p>
+</footer>
+</main>
+</body>
+</html>

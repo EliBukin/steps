@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steps GPS Route</title>
+<meta name="description" content="Una herramienta para Android gratuita y sencilla: tus pasos de cada día, y grabación GPS y un mapa para orientarte en excursiones, salidas en bici y trayectos todoterreno 4x4, con mapas sin conexión de países de todo el mundo. Sin cuenta, y tus pasos y recorridos se guardan en tu teléfono.">
+<link rel="icon" type="image/png" href="icon-192.png">
+<!-- Source: docs/site/index.html on the main branch. Published to the gh-pages branch with
+     scripts/build-site.sh (see docs/RELEASING.md). Everything on this page is served from the
+     same site: no scripts, fonts, analytics or anything else from elsewhere. -->
+<style>
+  :root {
+    color-scheme: light dark;
+    --fg: #1b1c1a; --muted: #4c524e; --bg: #f7f8f5; --card: #e6ebe6; --line: #cfd8d1;
+    --accent: #1b6e5a; --accent-fg: #ffffff; --quote: #dcebe3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #e4e6e2; --muted: #b4bbb5; --bg: #141615; --card: #222624; --line: #353b37;
+      --accent: #8fd8bd; --accent-fg: #0d2a21; --quote: #1d2b25;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+  a { color: var(--accent); }
+  header { display: flex; align-items: center; gap: 16px; margin: 8px 0 20px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; }
+  .tagline { margin: 4px 0 0; color: var(--muted); }
+  h2 { font-size: 1.3rem; margin: 2.4rem 0 .8rem; }
+  blockquote { margin: 0 0 1.2rem; padding: 16px 20px; background: var(--quote);
+               border-left: 4px solid var(--accent); border-radius: 0 12px 12px 0; font-size: 1.05rem; }
+  blockquote p { margin: 0; }
+  .shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(190px, 1fr); gap: 12px;
+           overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 12px; margin: 0 -2px; }
+  .shots figure { margin: 0; scroll-snap-align: start; }
+  .shots img { display: block; width: 100%; height: auto; border-radius: 14px;
+               border: 1px solid var(--line); background: var(--card); }
+  .shots figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;
+              padding: 0; margin: 0; list-style: none; }
+  .features li { background: var(--card); border-radius: 14px; padding: 14px 16px; }
+  .features b { display: block; margin-bottom: 2px; }
+  ul.plain { padding-left: 1.2rem; }
+  ul.plain li { margin: .3rem 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 1rem 0 0; padding: 0; list-style: none; }
+  .links a { display: inline-block; padding: 10px 16px; border-radius: 999px; text-decoration: none;
+             background: var(--accent); color: var(--accent-fg); font-weight: 600; }
+  .links .secondary { background: var(--card); color: var(--fg); }
+  .get { margin: 0 0 1.4rem; }
+  .get a { display: inline-block; padding: 12px 22px; border-radius: 999px; text-decoration: none;
+           background: var(--accent); color: var(--accent-fg); font-weight: 700; font-size: 1.05rem; }
+  .langs { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 0; list-style: none; font-size: .95rem; }
+  .langs a { text-decoration: none; }
+  .langs [aria-current] { font-weight: 700; color: var(--fg); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line);
+           font-size: .85rem; color: var(--muted); }
+  footer p { margin: .5rem 0; }
+  @media (min-width: 900px) { .shots { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); overflow: visible; } }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Idiomas">
+<ul class="langs">
+  <li><a href="index.html" hreflang="en" lang="en">English</a></li>
+  <li><a href="index-he.html" hreflang="he" lang="he">עברית</a></li>
+  <li><a href="index-es.html" hreflang="es" lang="es" aria-current="page">Español</a></li>
+  <li><a href="index-ru.html" hreflang="ru" lang="ru">Русский</a></li>
+  <li><a href="index-pt.html" hreflang="pt" lang="pt">Português</a></li>
+  <li><a href="index-de.html" hreflang="de" lang="de">Deutsch</a></li>
+</ul>
+</nav>
+<header>
+  <img src="icon-192.png" width="64" height="64" alt="">
+  <div>
+    <h1>Steps GPS Route</h1>
+    <p class="tagline">Una herramienta para Android gratuita y sencilla: tus pasos de cada día, y grabación GPS y un mapa para orientarte en excursiones, salidas en bici y trayectos todoterreno 4x4.</p>
+  </div>
+</header>
+
+<p class="get"><a href="https://play.google.com/store/apps/details?id=bukin.stepsgpsroute">Disponible en Google Play</a></p>
+
+<blockquote>
+  <p>Hice esta app porque necesitaba una herramienta robusta, sencilla y gratuita: una que lleve la cuenta de mi movimiento diario contando los pasos, y que grabe mi ruta y me ayude a orientarme y a encontrar el camino cuando hago senderismo o conduzco fuera de carretera en un 4x4. No es una app deportiva, solo una herramienta útil.</p>
+</blockquote>
+
+<div class="shots" role="list">
+  <figure role="listitem"><img src="screenshots/es/trip-map.webp" width="540" height="960" alt="Una excursión en el mapa, coloreada según la velocidad, con cuatro lugares marcados y dos paradas que muestran cuánto duraron"><figcaption>Una excursión, coloreada según la velocidad, con lugares y paradas.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/es/bike-ride.webp" width="540" height="960" alt="Una salida en bici por Jerusalén en el mapa, coloreada según la velocidad, con el icono de la bici junto a su fecha"><figcaption>Una salida en bici, que tus pasos distinguen de una caminata.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/es/offline-maps.webp" width="540" height="960" alt="Configuración, Mapas sin conexión: el mapa de Israel en el teléfono y países de África para descargar, cada uno con su tamaño"><figcaption>Mapas sin conexión de países de todo el mundo.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/es/today.webp" width="540" height="960" alt="Hoy: los pasos del día en un anillo completo frente a la meta de 5.000, con los pasos de ejercicio y los cotidianos, y el total de esta semana"><figcaption>Los pasos de hoy frente a tu meta.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/es/trip-details.webp" width="540" height="960" alt="Detalles del recorrido: distancia, duración, horario, tiempo en movimiento, ascenso y descenso, velocidad máxima y un gráfico de altitud, encima del mapa de la excursión"><figcaption>Los detalles del recorrido y el gráfico de altitud.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/es/trip-cut.webp" width="540" height="960" alt="El modo de corte: el trayecto en vehículo al final de una excursión, elegido con dos controles, en azul intenso en el mapa, con Eliminar este tramo y Guardar como recorrido nuevo"><figcaption>Corta un tramo, o guárdalo como recorrido nuevo.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/es/map-tab.webp" width="540" height="960" alt="La pestaña Mapa: tu posición en una ruta GPX importada, sus puntos de referencia, y cuánto llevas recorrido y cuánto te falta"><figcaption>Sigue una ruta GPX, en línea o sin conexión.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/es/stats-trips.webp" width="540" height="960" alt="Totales de los recorridos GPS: A pie, En bici y En vehículo, cada uno con recorridos, tiempo, distancia y velocidad media"><figcaption>Recorridos a pie, en bici y en vehículo, contados por separado.</figcaption></figure>
+</div>
+
+<h2>Qué hace</h2>
+<ul class="features">
+  <li><b>Pasos diarios</b>Los pasos de hoy en un anillo frente a tu meta, los últimos 7 días y las cifras acumuladas. Los pasos vienen de Health Connect (Salud conectada), de Android; la app solo los lee.</li>
+  <li><b>Recorridos GPS</b>Toca <i>Iniciar recorrido</i> antes de una excursión, una salida en bici o un trayecto en vehículo. La app graba tu ruta, a pie, en bici o a velocidad de vehículo, con la pantalla apagada, hasta que tocas <i>Terminar</i>.</li>
+  <li><b>Lugares</b>Marca un manantial, un cruce o un mirador sobre la marcha: desde la app, desde la notificación o desde la pantalla de bloqueo sin desbloquear.</li>
+  <li><b>Un mapa para el aire libre</b>Senderos, cauces secos y caminos de tierra, cimas y sombreado del relieve. Tu posición con un cono de brújula, y un mapa que puede girar contigo. El recorrido que estás grabando se dibuja en él sobre la marcha.</li>
+  <li><b>Mapas sin conexión del mundo</b>Descarga un país, o una región de uno grande, y el mapa funciona allí sin señal, con los senderos señalizados en sus colores, caminos de tierra, sendas y curvas de nivel. Fuera de tus mapas, la pestaña Mapa te ofrece el mapa del lugar donde estás.</li>
+  <li><b>Cada recorrido en un mapa</b>Coloreado según la velocidad, con tus lugares, su distancia, tiempo en movimiento, ascenso, velocidad máxima y un gráfico de altitud.</li>
+  <li><b>A pie, en bici o en vehículo</b>La app sugiere el tipo de cada recorrido según su velocidad y los pasos contados mientras avanzaba, y puedes cambiarlo. En Totales se cuentan por separado los recorridos a pie, en bici y en vehículo.</li>
+  <li><b>Paradas</b>Una pausa de 7 minutos o más aparece en el mapa del recorrido como una parada, con su duración. No suma distancia, ascenso ni tiempo en movimiento, así que un descanso largo no convierte la deriva del GPS en una caminata.</li>
+  <li><b>Cortar un recorrido</b>Corta un tramo de un recorrido terminado, como el regreso a casa en vehículo que olvidaste dejar de grabar, o guarda un tramo como un recorrido aparte.</li>
+  <li><b>GPX</b>Comparte o guarda cualquier recorrido como archivo GPX, para abrirlo en otras apps de mapas y navegación.</li>
+  <li><b>Rutas desde archivos GPX</b>¿Alguien te envía una excursión planificada o una ruta 4x4? Ábrela con la app y síguela en el mapa, en línea o sin conexión, con lo que llevas recorrido y lo que te falta.</li>
+  <li><b>Kilómetros o millas</b>Distancias, velocidades y altitudes en kilómetros y metros o en millas y pies, y fechas y semanas como es habitual en tu país.</li>
+  <li><b>Envía dónde estás</b>Un toque en la pestaña Mapa pone tu ubicación, como enlace de mapa, en WhatsApp, Telegram, un mensaje de texto o un correo electrónico. Una sola vez: no se sigue actualizando.</li>
+</ul>
+
+<h2>Solo una herramienta</h2>
+<ul class="plain">
+  <li><b>No es una app deportiva ni de fitness.</b> Sin planes de entrenamiento, insignias, rachas, clasificaciones ni feed. Hay una sola meta diaria de pasos, que fijas tú.</li>
+  <li><b>Tampoco es una app de salud.</b> No da consejos de salud. Las calorías, las "hamburguesas quemadas" y las demás cifras divertidas son estimaciones aproximadas.</li>
+  <li><b>Tus datos se guardan en tu teléfono.</b> Sin cuenta. Tus pasos, recorridos y posición nunca se me envían. Si la copia de seguridad de tu teléfono está activada, Android también guarda una copia cifrada de tus recorridos, rutas importadas y configuración en tu propia cuenta de Google (nunca tus pasos). La ubicación solo se usa mientras se graba un recorrido o el mapa está abierto.</li>
+  <li><b>Pocos anuncios.</b> Los anuncios de Google solo aparecen en Totales, Historial y la lista de recorridos. Nunca ven tus pasos, tus recorridos ni tu ubicación GPS.</li>
+  <li><b>Gratis.</b> Sin precio y sin nada bloqueado. Una compra opcional, <i>Invítame a un café</i> (US$2.99, una vez, en Configuración), quita los anuncios.</li>
+</ul>
+<p>Internet solo se usa para el mapa (de OpenFreeMap, con el sombreado del relieve de Mapterhorn), los mapas sin conexión (su lista y los mapas que pides, del propio servidor de mapas de la app, maps.eli-bukin.com), los anuncios de Google y la biblioteca de facturación de Google Play (para el café). Puedo ver registros de las solicitudes al servidor de mapas, incluida tu dirección IP (consulta la <a href="privacy-policy-es.html">política de privacidad</a>). Dentro de la zona de un mapa sin conexión, el mapa no necesita internet en absoluto.</p>
+
+<h2>Conviene saber</h2>
+<ul class="plain">
+  <li><b>Android:</b> 8.0 o posterior para los recorridos y el mapa; 14 o posterior, con Health Connect, para los pasos.</li>
+  <li><b>Idiomas:</b> inglés, hebreo (de derecha a izquierda), español, ruso, portugués y alemán. La app sigue el idioma de tu teléfono, y en Android 13 y versiones posteriores puedes darle su propio idioma en la configuración del teléfono. Con otros idiomas, se muestra en inglés.</li>
+  <li><b>Grabaciones largas:</b> configura el uso de batería de la app como <i>Sin restricciones</i>, para que Android no la detenga. Si lo hace, puedes reanudar el recorrido.</li>
+</ul>
+
+<ul class="links">
+  <li><a href="https://play.google.com/store/apps/details?id=bukin.stepsgpsroute">Google Play</a></li>
+  <li><a class="secondary" href="privacy-policy-es.html">Política de privacidad</a></li>
+  <li><a class="secondary" href="terms-es.html">Condiciones del servicio</a></li>
+</ul>
+
+<footer>
+  <p>Las capturas de pantalla muestran recorridos inventados por senderos y caminos reales. Datos del mapa © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>; sombreado del relieve © <a href="https://mapterhorn.com/attribution">Mapterhorn</a>.</p>
+  <p>Google Play es una marca comercial de Google LLC.</p>
+  <p>Esta página no tiene cookies, scripts ni analíticas. Está alojada en GitHub Pages, que registra las direcciones IP de los visitantes por motivos de seguridad; consulta la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Declaración de privacidad de GitHub</a>.</p>
+</footer>
+</main>
+</body>
+</html>

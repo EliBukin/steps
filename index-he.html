@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steps GPS Route</title>
+<meta name="description" content="כלי חינמי ופשוט ל-Android: הצעדים היומיומיים שלך, והקלטת GPS ומפה למציאת הדרך בטיולים רגליים, ברכיבות אופניים ובנסיעות שטח ב-4x4, עם מפות אופליין של מדינות בכל העולם. בלי חשבון, והצעדים והטיולים שלך נשמרים בטלפון.">
+<link rel="icon" type="image/png" href="icon-192.png">
+<!-- Hebrew translation of docs/site/index.html (Steps GPS Route 1.8). Published to the gh-pages
+     branch as index-he.html; publication requires owner approval. Everything on this page is
+     served from the same site: no scripts, fonts, analytics or anything else from elsewhere. -->
+<style>
+  :root {
+    color-scheme: light dark;
+    --fg: #1b1c1a; --muted: #4c524e; --bg: #f7f8f5; --card: #e6ebe6; --line: #cfd8d1;
+    --accent: #1b6e5a; --accent-fg: #ffffff; --quote: #dcebe3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #e4e6e2; --muted: #b4bbb5; --bg: #141615; --card: #222624; --line: #353b37;
+      --accent: #8fd8bd; --accent-fg: #0d2a21; --quote: #1d2b25;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+  a { color: var(--accent); }
+  header { display: flex; align-items: center; gap: 16px; margin: 8px 0 20px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; }
+  .tagline { margin: 4px 0 0; color: var(--muted); }
+  h2 { font-size: 1.3rem; margin: 2.4rem 0 .8rem; }
+  blockquote { margin: 0 0 1.2rem; padding: 16px 20px; background: var(--quote);
+               border-inline-start: 4px solid var(--accent); border-radius: 12px;
+               border-start-start-radius: 0; border-end-start-radius: 0; font-size: 1.05rem; }
+  blockquote p { margin: 0; }
+  .shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(190px, 1fr); gap: 12px;
+           overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 12px; margin: 0 -2px; }
+  .shots figure { margin: 0; scroll-snap-align: start; }
+  .shots img { display: block; width: 100%; height: auto; border-radius: 14px;
+               border: 1px solid var(--line); background: var(--card); }
+  .shots figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; line-height: 1.35; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;
+              padding: 0; margin: 0; list-style: none; }
+  .features li { background: var(--card); border-radius: 14px; padding: 14px 16px; }
+  .features b { display: block; margin-bottom: 2px; }
+  ul.plain { padding-inline-start: 1.2rem; }
+  ul.plain li { margin: .3rem 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 1rem 0 0; padding: 0; list-style: none; }
+  .links a { display: inline-block; padding: 10px 16px; border-radius: 999px; text-decoration: none;
+             background: var(--accent); color: var(--accent-fg); font-weight: 600; }
+  .links .secondary { background: var(--card); color: var(--fg); }
+  .get { margin: 0 0 1.4rem; }
+  .get a { display: inline-block; padding: 12px 22px; border-radius: 999px; text-decoration: none;
+           background: var(--accent); color: var(--accent-fg); font-weight: 700; font-size: 1.05rem; }
+  .langs { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 0; list-style: none; font-size: .95rem; }
+  .langs a { text-decoration: none; }
+  .langs [aria-current] { font-weight: 700; color: var(--fg); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line);
+           font-size: .85rem; color: var(--muted); }
+  footer p { margin: .5rem 0; }
+  @media (min-width: 900px) { .shots { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); overflow: visible; } }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="שפות">
+<ul class="langs">
+  <li><a href="index.html" hreflang="en" lang="en">English</a></li>
+  <li><a href="index-he.html" hreflang="he" lang="he" aria-current="page">עברית</a></li>
+  <li><a href="index-es.html" hreflang="es" lang="es">Español</a></li>
+  <li><a href="index-ru.html" hreflang="ru" lang="ru">Русский</a></li>
+  <li><a href="index-pt.html" hreflang="pt" lang="pt">Português</a></li>
+  <li><a href="index-de.html" hreflang="de" lang="de">Deutsch</a></li>
+</ul>
+</nav>
+<header>
+  <img src="icon-192.png" width="64" height="64" alt="">
+  <div>
+    <h1>Steps GPS Route</h1>
+    <p class="tagline">כלי חינמי ופשוט ל-Android: הצעדים היומיומיים שלך, והקלטת GPS ומפה למציאת הדרך בטיולים רגליים, ברכיבות אופניים ובנסיעות שטח ב-4x4.</p>
+  </div>
+</header>
+
+<p class="get"><a href="https://play.google.com/store/apps/details?id=bukin.stepsgpsroute">להורדה מ-Google Play</a></p>
+
+<blockquote>
+  <p>בניתי את האפליקציה הזו כי הייתי צריך כלי יציב, פשוט וחינמי: כלי שעוקב אחרי התנועה היומיומית שלי באמצעות ספירת צעדים, ושמקליט את המסלול שלי ועוזר לי לשמור על התמצאות ולמצוא את הדרך כשאני מטייל ברגל או נוסע בשטח ב-4x4. זו לא אפליקציית ספורט, רק כלי שימושי.</p>
+</blockquote>
+
+<div class="shots" role="list">
+  <figure role="listitem"><img src="screenshots/he/trip-map.webp" width="540" height="960" alt="טיול רגלי על המפה, צבוע לפי מהירות, עם ארבעה מקומות מסומנים ושתי עצירות שמראות כמה זמן נמשכה כל אחת"><figcaption>טיול רגלי, צבוע לפי מהירות, עם מקומות ועצירות.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/he/bike-ride.webp" width="540" height="960" alt="רכיבת אופניים בירושלים על המפה, צבועה לפי מהירות, עם סמל האופניים ליד התאריך שלה"><figcaption>רכיבת אופניים, שהצעדים שלך מבדילים אותה מהליכה.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/he/offline-maps.webp" width="540" height="960" alt="הגדרות, מפות אופליין: מפת ישראל בטלפון, ומדינות באפריקה להורדה, כל אחת עם הגודל שלה"><figcaption>מפות אופליין של מדינות בכל העולם.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/he/today.webp" width="540" height="960" alt="היום: הצעדים של היום בטבעת מלאה מול יעד של 5,000, עם צעדי אימון וצעדים יומיומיים, וסך הכול השבוע"><figcaption>הצעדים של היום מול היעד שלך.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/he/trip-details.webp" width="540" height="960" alt="פרטי הטיול: מרחק, משך, שעות, זמן בתנועה, עלייה וירידה, מהירות מרבית וגרף גובה, מעל המפה של הטיול הרגלי"><figcaption>פרטי הטיול וגרף הגובה.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/he/trip-cut.webp" width="540" height="960" alt="מצב חיתוך: הנסיעה בסוף טיול רגלי נבחרה בשתי ידיות, בכחול מודגש על המפה, עם &quot;מחיקת הקטע&quot; ו&quot;שמירה כטיול חדש&quot;"><figcaption>חיתוך קטע, או שמירה שלו כטיול חדש.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/he/map-tab.webp" width="540" height="960" alt="לשונית המפה: המיקום שלך על מסלול GPX מיובא, נקודות הציון שלו, וכמה עברת וכמה נשאר"><figcaption>מעקב אחרי מסלול GPX, עם או בלי אינטרנט.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/he/stats-trips.webp" width="540" height="960" alt="סטטיסטיקה של טיולי GPS: הליכות, רכיבות אופניים ונסיעות, לכל אחת מספר הטיולים, הזמן, המרחק והמהירות הממוצעת"><figcaption>הליכות, רכיבות אופניים ונסיעות נספרות בנפרד.</figcaption></figure>
+</div>
+
+<h2>מה היא עושה</h2>
+<ul class="features">
+  <li><b>צעדים יומיים</b>הצעדים של היום בטבעת מול היעד שלך, 7 הימים האחרונים, ונתונים לכל הזמנים. הצעדים מגיעים מ-Health Connect של Android; האפליקציה רק קוראת אותם.</li>
+  <li><b>טיולי GPS</b>מקישים על <i>התחלת טיול</i> לפני טיול רגלי, רכיבה או נסיעה. האפליקציה מקליטה את המסלול שלך, ברגל, באופניים או במהירות נסיעה, גם כשהמסך כבוי, עד שמקישים על <i>סיום</i>.</li>
+  <li><b>מקומות</b>מסמנים מעיין, צומת או תצפית בדרך: מהאפליקציה, מההתראה, או ממסך הנעילה בלי לבטל את הנעילה.</li>
+  <li><b>מפת שטח</b>שבילים, ואדיות ודרכי עפר, פסגות והצללת תבליט. המיקום שלך עם חרוט מצפן, ומפה שיכולה להסתובב איתך. הטיול שמוקלט מצטייר עליה תוך כדי תנועה.</li>
+  <li><b>מפות אופליין של העולם</b>מורידים מדינה, או אזור של מדינה גדולה, והמפה עובדת שם בלי קליטה, עם שבילים מסומנים בצבעים שלהם, דרכי עפר, משעולים וקווי גובה. מחוץ למפות שלך, לשונית המפה מציעה את המפה של המקום שבו את/ה נמצא/ת.</li>
+  <li><b>כל טיול על מפה</b>צבוע לפי מהירות, עם המקומות שסימנת, המרחק, הזמן בתנועה, העלייה, המהירות המרבית וגרף גובה.</li>
+  <li><b>הליכה, אופניים או נסיעה</b>האפליקציה מציעה את הסוג של כל טיול לפי המהירות שלו והצעדים שנספרו בזמן התנועה, ואפשר לשנות אותו. הסטטיסטיקה סופרת הליכות, רכיבות אופניים ונסיעות בנפרד.</li>
+  <li><b>עצירות</b>הפסקה של 7 דקות או יותר מופיעה על מפת הטיול כעצירה אחת, עם משך הזמן שלה. היא לא מוסיפה מרחק, עלייה או זמן בתנועה, כך שמנוחה ארוכה לא הופכת סטיות של ה-GPS להליכה.</li>
+  <li><b>חיתוך טיול</b>חיתוך קטע מטיול שהסתיים, כמו הנסיעה הביתה כששכחת לעצור את ההקלטה, או שמירת קטע כטיול בפני עצמו.</li>
+  <li><b>GPX</b>שיתוף או שמירה של כל טיול כקובץ GPX, כדי לפתוח אותו באפליקציות מפות וניווט אחרות.</li>
+  <li><b>מסלולים מקובצי GPX</b>מישהו שלח לך מסלול מתוכנן לטיול רגלי או לנסיעת 4x4? פותחים אותו באפליקציה ועוקבים אחריו על המפה, עם או בלי אינטרנט, כולל כמה עברת וכמה נשאר.</li>
+  <li><b>קילומטרים או מיילים</b>מרחקים, מהירויות וגבהים בקילומטרים ומטרים או במיילים ורגל, ותאריכים ושבועות כמקובל בארץ שלך.</li>
+  <li><b>שליחת המיקום שלך</b>הקשה אחת בלשונית המפה מכניסה את המיקום שלך, כקישור למפה, ל-WhatsApp, ל-Telegram, להודעת טקסט או לאימייל. פעם אחת: הוא לא ממשיך להתעדכן.</li>
+</ul>
+
+<h2>רק כלי</h2>
+<ul class="plain">
+  <li><b>לא אפליקציית ספורט או כושר.</b> בלי תוכניות אימון, תגים, רצפים, טבלאות דירוג או פיד. יש יעד צעדים יומי אחד, ואותו את/ה קובע/ת בעצמך.</li>
+  <li><b>גם לא אפליקציית בריאות.</b> היא לא נותנת עצות בריאות. קלוריות, "המבורגרים שנשרפו" ושאר הנתונים בשביל הכיף הם הערכות גסות.</li>
+  <li><b>המידע שלך נשמר בטלפון.</b> בלי חשבון. הצעדים, הטיולים והמיקום שלך אף פעם לא נשלחים אליי. אם הגיבוי של הטלפון שלך פועל, Android שומר גם עותק מוצפן של הטיולים, המסלולים המיובאים וההגדרות שלך בחשבון Google שלך (הצעדים שלך אף פעם לא נכללים בעותק הזה). המיקום משמש רק בזמן הקלטת טיול או כשהמפה פתוחה.</li>
+  <li><b>מעט מודעות.</b> מודעות של Google מופיעות רק בסטטיסטיקה, בהיסטוריה וברשימת הטיולים. הן אף פעם לא רואות את הצעדים, הטיולים או מיקום ה-GPS שלך.</li>
+  <li><b>חינם.</b> בלי מחיר, ושום דבר לא נעול. רכישה אחת שאינה חובה, <i>קנו לי קפה</i> (<bdi>$2.99</bdi>, פעם אחת, בהגדרות), מכבה את המודעות.</li>
+</ul>
+<p>האינטרנט משמש רק למפה (מ-OpenFreeMap, עם הצללת תבליט מ-Mapterhorn), למפות האופליין (הרשימה שלהן, והמפות שאת/ה מבקש/ת, משרת המפות של האפליקציה עצמה, <bdi>maps.eli-bukin.com</bdi>), למודעות של Google ולספריית החיוב של Google Play (עבור הקפה). אני יכול לראות רשומות של בקשות לשרת המפות, כולל כתובת ה-IP שלך (ראו את <a href="privacy-policy-he.html">מדיניות הפרטיות</a>). בתוך השטח של מפת אופליין, המפה לא צריכה אינטרנט בכלל.</p>
+
+<h2>כדאי לדעת</h2>
+<ul class="plain">
+  <li><b>Android:</b> 8.0 ומעלה לטיולים ולמפה; 14 ומעלה, עם Health Connect, לצעדים.</li>
+  <li><b>שפות:</b> אנגלית, עברית (מימין לשמאל), ספרדית, רוסית, פורטוגזית וגרמנית. האפליקציה פועלת לפי השפה של הטלפון שלך, וב-<bdi>Android 13</bdi> ומעלה אפשר לתת לה שפה משלה בהגדרות הטלפון. בשפות אחרות היא מוצגת באנגלית.</li>
+  <li><b>הקלטות ארוכות:</b> כדאי להגדיר את השימוש בסוללה של האפליקציה ל<i>ללא הגבלות</i>, כדי ש-Android לא יעצור אותה. אם הוא בכל זאת עוצר אותה, אפשר להמשיך את הטיול.</li>
+</ul>
+
+<ul class="links">
+  <li><a href="https://play.google.com/store/apps/details?id=bukin.stepsgpsroute">Google Play</a></li>
+  <li><a class="secondary" href="privacy-policy-he.html">מדיניות פרטיות</a></li>
+  <li><a class="secondary" href="terms-he.html">תנאי שימוש</a></li>
+</ul>
+
+<footer>
+  <p>צילומי המסך מראים טיולים מומצאים לאורך שבילים ודרכים אמיתיים. נתוני המפה © התורמים של <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>; הצללת תבליט © <a href="https://mapterhorn.com/attribution">Mapterhorn</a>.</p>
+  <p>Google Play הוא סימן מסחרי של <bdi>Google LLC</bdi>.</p>
+  <p>בדף הזה אין קובצי Cookie, סקריפטים או ניתוח נתונים. הוא מתארח ב-GitHub Pages, שרושם את כתובות ה-IP של המבקרים למטרות אבטחה; ראו את <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">הצהרת הפרטיות של GitHub</a>.</p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Steps GPS Route</title>
-<meta name="description" content="A free, simple Android tool: your everyday steps, and GPS recording and a map to find your way on hikes and off-road 4x4 drives. No account, no analytics, and your steps and trips stay on your phone.">
+<meta name="description" content="A free, simple Android tool: your everyday steps, and GPS recording and a map to find your way on hikes, bike rides and off-road 4x4 drives, with offline maps of countries all over the world. No account, and your steps and trips are kept on your phone.">
 <link rel="icon" type="image/png" href="icon-192.png">
 <!-- Source: docs/site/index.html on the main branch. Published to the gh-pages branch with
      scripts/build-site.sh (see docs/RELEASING.md). Everything on this page is served from the
@@ -53,6 +53,9 @@
   .get { margin: 0 0 1.4rem; }
   .get a { display: inline-block; padding: 12px 22px; border-radius: 999px; text-decoration: none;
            background: var(--accent); color: var(--accent-fg); font-weight: 700; font-size: 1.05rem; }
+  .langs { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 0; list-style: none; font-size: .95rem; }
+  .langs a { text-decoration: none; }
+  .langs [aria-current] { font-weight: 700; color: var(--fg); }
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line);
            font-size: .85rem; color: var(--muted); }
   footer p { margin: .5rem 0; }
@@ -61,11 +64,21 @@
 </head>
 <body>
 <main>
+<nav aria-label="Languages">
+<ul class="langs">
+  <li><a href="index.html" hreflang="en" lang="en" aria-current="page">English</a></li>
+  <li><a href="index-he.html" hreflang="he" lang="he">עברית</a></li>
+  <li><a href="index-es.html" hreflang="es" lang="es">Español</a></li>
+  <li><a href="index-ru.html" hreflang="ru" lang="ru">Русский</a></li>
+  <li><a href="index-pt.html" hreflang="pt" lang="pt">Português</a></li>
+  <li><a href="index-de.html" hreflang="de" lang="de">Deutsch</a></li>
+</ul>
+</nav>
 <header>
   <img src="icon-192.png" width="64" height="64" alt="">
   <div>
     <h1>Steps GPS Route</h1>
-    <p class="tagline">A free, simple Android tool: your everyday steps, and GPS recording and a map to find your way on hikes and off-road 4x4 drives.</p>
+    <p class="tagline">A free, simple Android tool: your everyday steps, and GPS recording and a map to find your way on hikes, bike rides and off-road 4x4 drives.</p>
   </div>
 </header>
 
@@ -78,25 +91,30 @@
 <div class="shots" role="list">
   <figure role="listitem"><img src="screenshots/map-recording.webp" width="540" height="1200" alt="The map in Makhtesh Ramon with no signal: a trip being recorded in orange, marked spots, the blue dot with its compass cone, colored trail marks and contour lines, and the Routes and Share my location buttons at the top"><figcaption>The map in Makhtesh Ramon, offline, while a trip records.</figcaption></figure>
   <figure role="listitem"><img src="screenshots/trip-drive.webp" width="540" height="1200" alt="A 4x4 drive in Makhtesh Ramon on the map, colored by speed from 11 to 71 km/h, with three spots"><figcaption>A 4x4 drive, colored by speed, with spots.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/trip-bike.webp" width="540" height="1200" alt="A made-up bike ride in Jerusalem on the map, colored by speed, with the bike icon next to its date"><figcaption>A bike ride, told from a walk by your steps.</figcaption></figure>
   <figure role="listitem"><img src="screenshots/trip-hike.webp" width="540" height="1200" alt="A hike at Ein Gedi on the map, colored by speed, along marked paths, with four spots and a stop showing how long it lasted"><figcaption>A hike at Ein Gedi, along the marked paths.</figcaption></figure>
   <figure role="listitem"><img src="screenshots/today.webp" width="540" height="1200" alt="Today: 8,571 of 10,000 steps in a ring, with workout and incidental steps and this week's total"><figcaption>Today's steps against your goal.</figcaption></figure>
   <figure role="listitem"><img src="screenshots/trip-details.webp" width="540" height="1200" alt="Trip details: distance, duration, time, moving time, climb and descent, top speed and a height chart, below the hike's map with its stop"><figcaption>Trip details and the height chart.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/trip-cut.webp" width="540" height="1200" alt="Cut mode on the Ein Gedi hike: a part picked with two handles, bold blue on the map over the pale rest of the route, with Delete this part and Save as a new trip"><figcaption>Cut a part out, or save it as a new trip.</figcaption></figure>
   <figure role="listitem"><img src="screenshots/trips-recording.webp" width="540" height="1200" alt="The Trips screen while recording: elapsed time, distance, GPS signal, Mark spot and Finish trip"><figcaption>Recording: mark spots as you go.</figcaption></figure>
-  <figure role="listitem"><img src="screenshots/settings-offline-maps.webp" width="540" height="1200" alt="Settings with the offline map of Israel downloaded to the phone"><figcaption>The offline map of Israel, downloaded once.</figcaption></figure>
+  <figure role="listitem"><img src="screenshots/settings-offline-maps.webp" width="540" height="1200" alt="Settings, Offline maps: the map of Israel on the phone, and the countries of Africa to download, each with its size"><figcaption>Offline maps of countries all over the world.</figcaption></figure>
   <figure role="listitem"><img src="screenshots/he-dark-trip-detail.webp" width="540" height="1200" alt="The Makhtesh Ramon drive in Hebrew and dark mode, with the details panel open"><figcaption>In Hebrew and dark mode too.</figcaption></figure>
 </div>
 
 <h2>What it does</h2>
 <ul class="features">
   <li><b>Daily steps</b>Today's steps in a ring against your goal, the last 7 days, and lifetime numbers. The steps come from Android's Health Connect; the app only reads them.</li>
-  <li><b>GPS trips</b>Tap <i>Start trip</i> before a hike or a drive. The app records your route, on foot or at driving speed, with the screen off, until you tap <i>Finish</i>.</li>
+  <li><b>GPS trips</b>Tap <i>Start trip</i> before a hike, a ride or a drive. The app records your route, on foot, on a bike or at driving speed, with the screen off, until you tap <i>Finish</i>.</li>
   <li><b>Spots</b>Mark a spring, a junction or a viewpoint as you go: from the app, from the notification, or from the lock screen without unlocking.</li>
   <li><b>An outdoor map</b>Trails, wadis and jeep tracks, peaks and hill shading. Your position with a compass cone, and a map that can turn with you. The trip you're recording draws on it as you go.</li>
-  <li><b>An offline map of Israel</b>Download it once (150 MB) and the map works with no signal, with marked trails in their colors, jeep tracks, wadis and contour lines.</li>
-  <li><b>Every trip on a map</b>Colored by speed, with your spots, its distance, moving time, climb, top speed and a height chart. Walks and drives are counted separately.</li>
+  <li><b>Offline maps of the world</b>Download a country, or a region of a big one, and the map works there with no signal, with marked trails in their colors, jeep tracks, paths and contour lines. Away from your maps, the Map tab offers the map of where you are.</li>
+  <li><b>Every trip on a map</b>Colored by speed, with your spots, its distance, moving time, climb, top speed and a height chart.</li>
+  <li><b>Walk, bike or drive</b>The app suggests each trip's type from its speed and the steps counted while it moved, and you can change it. Stats counts walks, bike rides and drives separately.</li>
   <li><b>Stops</b>A break of 7 minutes or more shows on the trip's map as one stop, with how long it lasted. It adds no distance, climb or moving time, so a long rest doesn't turn GPS drift into walking.</li>
+  <li><b>Cut a trip</b>Cut a part out of a finished trip, like the drive home you forgot to stop recording, or save a part as a trip of its own.</li>
   <li><b>GPX</b>Share or save any trip as a GPX file, to open it in other map and navigation apps.</li>
   <li><b>Routes from GPX files</b>Someone sends you a planned hike or 4x4 route? Open it with the app and follow it on the map, online or offline, with how far you've come and how far is left.</li>
+  <li><b>Kilometers or miles</b>Distances, speeds and heights in kilometers and meters or in miles and feet, and dates and weeks as usual in your country.</li>
   <li><b>Send where you are</b>One tap on the Map tab puts your location, as a map link, in WhatsApp, Telegram, a text or an email. Once: it doesn't keep updating.</li>
 </ul>
 
@@ -104,16 +122,16 @@
 <ul class="plain">
   <li><b>Not a sport or fitness app.</b> No training plans, badges, streaks, leaderboards or feed. There's one daily step goal, which you set yourself.</li>
   <li><b>Not a health app either.</b> It gives no health advice. Calories, "burgers burned" and the other fun numbers are rough estimates.</li>
-  <li><b>Your data stays on your phone.</b> No account, no analytics. Nothing is sent to me. Location is used only while a trip records or the map is open.</li>
+  <li><b>Your data is kept on your phone.</b> No account. Your steps, trips and position are never sent to me. If your phone's backup is on, Android also keeps an encrypted copy of your trips, imported routes and settings in your own Google account (never your steps). Location is used only while a trip records or the map is open.</li>
   <li><b>A few ads.</b> Ads from Google show only on Stats, History and the trips list. They never see your steps, trips or GPS location.</li>
   <li><b>Free.</b> No price, and nothing locked. One optional purchase, <i>Buy me a coffee</i> ($2.99, once, in Settings), turns the ads off.</li>
 </ul>
-<p>The internet is used only for the map (from OpenFreeMap, with hill shading from Mapterhorn), the offline map when you ask for it (from GitHub), and the ads (from Google). Inside the offline map's area, the map needs no internet at all.</p>
+<p>The internet is used only for the map (from OpenFreeMap, with hill shading from Mapterhorn), the offline maps (their list, and the maps you ask for, from the app's own map server, maps.eli-bukin.com), Google's ads and Google Play's billing library (for the coffee). I can see records of requests to the map server, including your IP address (see the <a href="privacy-policy.html">privacy policy</a>). Inside an offline map's area, the map needs no internet at all.</p>
 
 <h2>Good to know</h2>
 <ul class="plain">
   <li><b>Android:</b> 8.0 or newer for trips and the map; 14 or newer, with Health Connect, for steps.</li>
-  <li><b>Languages:</b> Hebrew (right to left) on a phone set to Hebrew, and English otherwise.</li>
+  <li><b>Languages:</b> English, Hebrew (right to left), Spanish, Russian, Portuguese and German. The app follows your phone's language, and on Android 13 and newer you can give it its own language in the phone's settings. Other languages see English.</li>
   <li><b>Long recordings:</b> set the app's battery use to <i>Unrestricted</i>, so Android doesn't stop it. If it does, you can resume the trip.</li>
 </ul>
 
