@@ -46,7 +46,7 @@
 <li><strong>Where to get them:</strong> all 4,048 packs are free for anyone. The list with download links is <a href="https://maps.eli-bukin.com/maps2.json">https://maps.eli-bukin.com/maps2.json</a> (map version v2026-11).</li>
 <li><strong>How they are made:</strong> each vector file is built with <a href="https://github.com/onthegomap/planetiler">Planetiler</a> (OpenMapTiles profile) from OpenStreetMap data. Two outdoor layers are added (tracks and paths, and waterways), plus contour lines made from the pack's terrain.</li>
 <li><strong>Also used (courtesy, no licence duty):</strong> the low-zoom land, sea and boundary shapes come from <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> (public domain), as in Planetiler's OpenMapTiles profile; some area names in the map list come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0).</li>
-<li><strong>Terrain is not under the ODbL.</strong> The terrain PMTiles files, the contour layer inside the vector files and the hill shading are all made from the terrain, and are <strong>not</strong> under the ODbL. They stay under the licences of their sources. See <a href="#mapterhorn">Mapterhorn</a>, <a href="#copernicus">Copernicus</a> and <a href="#terrain-sources">the other terrain sources</a>.</li>
+<li><strong>Terrain is not under the ODbL.</strong> The terrain PMTiles files, and the contour lines and hill shading made from them, are <strong>not</strong> under the ODbL. This includes the contour layer inside the vector files. They stay under the licences of their sources. See <a href="#mapterhorn">Mapterhorn</a>, <a href="#copernicus">Copernicus</a> and <a href="#terrain-sources">the other terrain sources</a>.</li>
 </ul>
 
 <h2 id="openmaptiles">© OpenMapTiles</h2>
@@ -136,11 +136,11 @@
 <li>Anchor: <code>#spw</code></li>
 </ul>
 
-<h3 id="vlaanderen">Belgium (Flanders): © Vlaanderen</h3>
+<h3 id="vlaanderen">Belgium (Flanders): Bron: Digitaal Vlaanderen</h3>
 <ul>
 <li>Producer (licensor): agentschap Digitaal Vlaanderen. Data: Digitaal Hoogtemodel Vlaanderen II, DTM, raster, 1 m (<a href="https://www.vlaanderen.be/datavindplaats/catalogus/digitaal-hoogtemodel-vlaanderen-ii-dtm-raster-1-m">dataset</a>).</li>
 <li>Licence: Modellicentie Gratis Hergebruik v1.0 (model licence for free reuse; <a href="https://www.vlaanderen.be/digitaal-vlaanderen/onze-diensten-en-platformen/open-data/voorwaarden-voor-het-hergebruik-van-overheidsinformatie">conditions for reuse</a>; <a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/beflanders/LICENSE.pdf">copy in Mapterhorn's source catalog</a>). Modified.</li>
-<li>Source: agentschap Digitaal Vlaanderen, Digitaal Hoogtemodel Vlaanderen II.</li>
+<li>Statement: Bron: Digitaal Vlaanderen (the credit the dataset's catalogue page sets).</li>
 <li>Anchor: <code>#vlaanderen</code></li>
 </ul>
 
@@ -401,6 +401,7 @@
 <li>Producer: 国土交通省国土地理院 (Geospatial Information Authority of Japan, GSI). Data: 基盤地図情報（数値標高モデル） (Fundamental Geospatial Data, digital elevation model) (<a href="https://service.gsi.go.jp/kiban/app/">dataset</a>).</li>
 <li>Licence: <a href="https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html">国土地理院コンテンツ利用規約</a> (GSI Content Terms of Use; <a href="https://www.gsi.go.jp/LAW/2930-meizi.html">how to state the source</a>). Mapterhorn lists the Survey Act approval it obtained: 測量法に基づく国土地理院長承認（使用）R 8JHs 131.</li>
 <li>Source: 基盤地図情報（数値標高モデル）（国土地理院）を加工して作成 (made by processing GSI's Fundamental Geospatial Data, digital elevation model).</li>
+<li>Mapterhorn's Survey Act approval, shown in the app's map credits for packs whose terrain includes GSI data (Japan, 2 South Korea packs and Sakhalin), for packs installed from the 2026-12-19 map lists on: 測量法に基づく国土地理院長承認（使用）R 8JHs 131</li>
 <li>Anchor: <code>#gsi</code></li>
 </ul>
 
@@ -429,6 +430,7 @@
 <ul>
 <li>Producer: Toitū Te Whenua Land Information New Zealand (LINZ). Data: New Zealand LiDAR 1m DEM (<a href="https://www.linz.govt.nz/products-services/data/types-linz-data/elevation-data/access-elevation-data">dataset</a>).</li>
 <li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Statement: Sourced from the <a href="https://data.linz.govt.nz/">LINZ Data Service</a> and licensed by Toitū Te Whenua Land Information New Zealand for re-use under the Creative Commons Attribution 4.0 International licence.</li>
 <li>Anchor: <code>#linz</code></li>
 </ul>
 
@@ -537,7 +539,7 @@
 <ul>
 <li>Producer: © Environment Agency. Data: LIDAR Composite Digital Terrain Model (DTM) - 1m (<a href="https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc">dataset</a>).</li>
 <li>Licence: <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Modified.</li>
-<li>Statement: Contains public sector information licensed under the Open Government Licence v3.0.</li>
+<li>Statement: © Environment Agency copyright and/or database right 2022. All rights reserved.</li>
 <li>Anchor: <code>#environment-agency</code></li>
 </ul>
 
@@ -545,7 +547,7 @@
 <ul>
 <li>Producer: Scottish Government. Data: LiDAR for Scotland Phase 1 - DTM (<a href="https://www.spatialdata.gov.scot/geonetwork/srv/eng/catalog.search#/metadata/40017f89-2857-49cb-a913-e0784f250769">dataset</a>).</li>
 <li>Licence: <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Modified.</li>
-<li>Statement: Contains public sector information licensed under the Open Government Licence v3.0.</li>
+<li>Statement: Crown copyright Scottish Government, SEPA and Scottish Water (2012).</li>
 <li>Anchor: <code>#gi-sat</code></li>
 </ul>
 
@@ -553,7 +555,7 @@
 <ul>
 <li>Producer: Welsh Government and NRW. Data: Wales DTM 1m (<a href="https://datamap.gov.wales/maps/lidar-data-download/">dataset</a>).</li>
 <li>Licence: <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Modified.</li>
-<li>Statement: Contains public sector information licensed under the Open Government Licence v3.0.</li>
+<li>Statement: Wales DTM 1m: Welsh Government and Natural Resources Wales. Contains public sector information licensed under the Open Government Licence v3.0.</li>
 <li>Anchor: <code>#gov-wales</code></li>
 </ul>
 
