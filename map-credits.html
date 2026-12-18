@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Map credits and licences - Steps GPS Route</title>
+<!-- Source: docs/map-credits.html. Published to the gh-pages branch as map-credits.html.
+     Same look as docs/terms.html. The map lists' credit links point to the section ids on this
+     page; keep them stable. -->
+<style>
+  :root { color-scheme: light dark; --fg: #1b1c1f; --bg: #f7f8fa; --accent: #2c5f9e; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e3e4e8; --bg: #15171b; --accent: #9cc2f5; } }
+  body { margin: 0; padding: 24px 16px 48px; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.8rem; margin: 0 0 1rem; }
+  h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+  a { color: var(--accent); }
+  code { font-size: .9em; overflow-wrap: anywhere; }
+  ul { padding-left: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Steps GPS Route: Map credits and licences</h1>
+<ul>
+<li><strong>App:</strong> Steps GPS Route</li>
+<li><strong>Developer:</strong> bukin</li>
+<li><strong>Updated 2026-12-19</strong></li>
+</ul>
+
+<h2 id="intro">About this page</h2>
+<p>Steps GPS Route shows maps in two ways:</p>
+<ul>
+<li><strong>Online map:</strong> vector tiles from OpenFreeMap (OpenStreetMap data, OpenMapTiles schema), with hill shading made from Mapterhorn's terrain tiles (<code>tiles.mapterhorn.com</code>).</li>
+<li><strong>Offline map packs:</strong> 4,048 packs (map version v2026-11), free for anyone at <a href="https://maps.eli-bukin.com/maps2.json">https://maps.eli-bukin.com/maps2.json</a>. Each pack has a vector PMTiles file (map data) and a terrain PMTiles file (elevation).</li>
+</ul>
+<p>The map credit in the app (the (i) button) lists the sources of each map. In the offline map lists from 2026-12-19 on, each terrain credit links to its own section below, and the OpenStreetMap and OpenMapTiles credits link to those projects' own pages. Maps installed earlier, and the online map, link their terrain credits to Mapterhorn's list. This page gives each source's licence and any wording its licence requires.</p>
+
+<h2 id="openstreetmap">© OpenStreetMap contributors</h2>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+<ul>
+<li><strong>Licence:</strong> OpenStreetMap data is available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>.</li>
+<li><strong>The OpenStreetMap layers are a Derivative Database.</strong> The OpenStreetMap layers in the vector PMTiles files of the offline packs are a Derivative Database made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. The same files also hold a contour layer made from the terrain. It is not under the ODbL and keeps its sources' licences: each file is a Collective Database in the ODbL's sense. The maps the app draws from them are Produced Works that contain information from OpenStreetMap, made available under the ODbL.</li>
+<li><strong>Where to get them:</strong> all 4,048 packs are free for anyone. The list with download links is <a href="https://maps.eli-bukin.com/maps2.json">https://maps.eli-bukin.com/maps2.json</a> (map version v2026-11).</li>
+<li><strong>How they are made:</strong> each vector file is built with <a href="https://github.com/onthegomap/planetiler">Planetiler</a> (OpenMapTiles profile) from OpenStreetMap data. Two outdoor layers are added (tracks and paths, and waterways), plus contour lines made from the pack's terrain.</li>
+<li><strong>Also used (courtesy, no licence duty):</strong> the low-zoom land, sea and boundary shapes come from <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> (public domain), as in Planetiler's OpenMapTiles profile; some area names in the map list come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0).</li>
+<li><strong>Terrain is not under the ODbL.</strong> The terrain PMTiles files, the contour layer inside the vector files and the hill shading are all made from the terrain, and are <strong>not</strong> under the ODbL. They stay under the licences of their sources. See <a href="#mapterhorn">Mapterhorn</a>, <a href="#copernicus">Copernicus</a> and <a href="#terrain-sources">the other terrain sources</a>.</li>
+</ul>
+
+<h2 id="openmaptiles">© OpenMapTiles</h2>
+<p>© <a href="https://www.openmaptiles.org/">OpenMapTiles</a>. The vector tiles (online and offline) use the OpenMapTiles schema. The OpenMapTiles schema and design are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (<a href="https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md">licence details</a>). The offline packs add outdoor layers to the schema.</p>
+
+<h2 id="openfreemap">OpenFreeMap</h2>
+<p>The online map's vector tiles come from <a href="https://openfreemap.org">OpenFreeMap</a> (<a href="https://openfreemap.org">https://openfreemap.org</a>). The tiles carry the credit "OpenFreeMap © OpenMapTiles Data from OpenStreetMap".</p>
+
+<h2 id="mapterhorn">© Mapterhorn</h2>
+<p><a href="https://mapterhorn.com">Mapterhorn</a> collected the terrain (elevation) data used for hill shading online and for the terrain files in the offline packs. Its full list of sources is at <a href="https://mapterhorn.com/attribution">https://mapterhorn.com/attribution</a>. Each terrain file in a pack holds Mapterhorn's Terrarium elevation tiles for the pack's area. The terrain stays under the licences of its original sources, listed below.</p>
+<p><strong>Terrain modified: hill shading and contour lines made from it.</strong></p>
+
+<h2 id="copernicus">© Copernicus</h2>
+<p>Most packs (4,015) and the online hill shading use the Copernicus DEM GLO-30 (Copernicus WorldDEM-30), under the <a href="https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf">Licence for Copernicus DEM instance COP-DEM-GLO-30-F Global 30m Full, Free &amp; Open</a> (<a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/glo30/LICENSE.pdf">copy in Mapterhorn's source catalog</a>).</p>
+<p>Source notice (Article 6(a)):</p>
+<blockquote><p>© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p></blockquote>
+<p>The terrain was modified (hill shading and contour lines made from it). Notice under Article 6(b):</p>
+<blockquote><p>produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved</p></blockquote>
+<p>No liability (Article 6(c)):</p>
+<blockquote><p>The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</p></blockquote>
+<p>Later users (Article 6(e)): if you copy, share or publish the Copernicus terrain from these packs, changed or not, you are bound by the same obligations of the <a href="https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf">Copernicus WorldDEM-30 licence</a> (Article 6), and you must bind your own users to them.</p>
+
+<h2 id="terrain-sources">Other terrain sources</h2>
+<p>By country or area, A to Z. Every source below was modified in the same way: hill shading and contour lines made from it. Licence names and dataset links are as given by <a href="https://download.mapterhorn.com/attribution.json">Mapterhorn's list of sources</a>.</p>
+
+<h3 id="geoscience-australia">Australia: © Geoscience Australia</h3>
+<ul>
+<li>Producer: Geoscience Australia. Data: Digital Elevation Model (DEM) of Australia derived from LiDAR 5 Metre Grid (<a href="https://pid.geoscience.gov.au/dataset/ga/89644">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (<a href="https://www.ga.gov.au/copyright">Geoscience Australia copyright</a>). Modified.</li>
+<li>Statement: © Commonwealth of Australia (Geoscience Australia) 2015</li>
+<li>Anchor: <code>#geoscience-australia</code></li>
+</ul>
+
+<h3 id="list">Australia (Tasmania): © LIST</h3>
+<ul>
+<li>Producer: The LIST © State of Tasmania. Data: Tasmanian 2 metre Digital Elevation Model (<a href="https://source.coop/alexgleith/tasmania-dem-2m">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Modified.</li>
+<li>Anchor: <code>#list</code></li>
+</ul>
+
+<h3 id="bev">Austria: © BEV</h3>
+<ul>
+<li>Producer: BEV - Bundesamt für Eich- und Vermessungswesen. Data: Digitales Geländehöhenmodell (ALS-DGM) - Höhenraster (<a href="https://www.bev.gv.at/Services/Produkte/Digitales-Gelaendehoehenmodell/ALS-Hoehenraster.html">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#bev</code></li>
+</ul>
+
+<h3 id="burgenland">Austria: © burgenland.at</h3>
+<ul>
+<li>Producer: Land Burgenland. Data: Digitales Geländemodell 5 Meter - Burgenland (<a href="https://www.burgenland.at/service/open-government-data/bestandsliste/detail/digitales-gelaendemodell-5-meter-burgenland/">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#burgenland</code></li>
+</ul>
+
+<h3 id="geoland">Austria: © geoland.at</h3>
+<ul>
+<li>Producer: geoland.at, Land Kärnten. Data: Digital Elevation Modell (DEM) Austria (<a href="https://www.data.gv.at/datasets/b5de6975-417b-4320-afdb-eb2a9e2a1dbf?locale=de">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#geoland</code></li>
+</ul>
+
+<h3 id="ktn">Austria: © ktn.gv.at</h3>
+<ul>
+<li>Producer: Land Kärnten. Data: Digitales Gelände- und Oberflächenmodell Kärnten (<a href="https://www.data.gv.at/katalog/dataset/c4352e0c-f811-4c59-bdac-4ba199684fc2">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (Land Kärnten - data.gv.at). Modified.</li>
+<li>Anchor: <code>#ktn</code></li>
+</ul>
+
+<h3 id="land-oberoesterreich">Austria: © land-oberoesterreich.gv.at</h3>
+<ul>
+<li>Producer: Land Oberösterreich. Data: Digitales Geländemodell (DGM) Land Oberösterreich (<a href="https://www.data.gv.at/katalog/dataset/d8f39b43-f52b-4387-9b6d-b93b412a2fc2">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#land-oberoesterreich</code></li>
+</ul>
+
+<h3 id="salzburg">Austria: © salzburg.gv.at</h3>
+<ul>
+<li>Producer: Land Salzburg. Data: Digitales Geländemodell 1 m (DGM) Land Salzburg (<a href="https://www.data.gv.at/katalog/dataset/093d4dec-8397-4faf-b690-b8cbe9a9dc31">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#salzburg</code></li>
+</ul>
+
+<h3 id="spw">Belgium (Wallonia): © SPW</h3>
+<ul>
+<li>Producer: Service public de Wallonie (SPW). Data: Relief de la Wallonie - Modèle Numérique de Terrain (MNT) 2021-2022 (<a href="https://geoportail.wallonie.be/catalogue/a004e570-99d6-4fe5-b83d-49b774409278.html">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#spw</code></li>
+</ul>
+
+<h3 id="vlaanderen">Belgium (Flanders): © Vlaanderen</h3>
+<ul>
+<li>Producer (licensor): agentschap Digitaal Vlaanderen. Data: Digitaal Hoogtemodel Vlaanderen II, DTM, raster, 1 m (<a href="https://www.vlaanderen.be/datavindplaats/catalogus/digitaal-hoogtemodel-vlaanderen-ii-dtm-raster-1-m">dataset</a>).</li>
+<li>Licence: Modellicentie Gratis Hergebruik v1.0 (model licence for free reuse; <a href="https://www.vlaanderen.be/digitaal-vlaanderen/onze-diensten-en-platformen/open-data/voorwaarden-voor-het-hergebruik-van-overheidsinformatie">conditions for reuse</a>; <a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/beflanders/LICENSE.pdf">copy in Mapterhorn's source catalog</a>). Modified.</li>
+<li>Source: agentschap Digitaal Vlaanderen, Digitaal Hoogtemodel Vlaanderen II.</li>
+<li>Anchor: <code>#vlaanderen</code></li>
+</ul>
+
+<h3 id="nrcan">Canada: © NRCan</h3>
+<ul>
+<li>Producer: Natural Resources Canada. Data: Canada DTM 2018-2024 (<a href="https://open.canada.ca/data/en/dataset/0fe65119-e96e-4a57-8bfe-9d9245fba06b">dataset</a>).</li>
+<li>Licence: <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Modified.</li>
+<li>Statement: Contains information licensed under the Open Government Licence – Canada.</li>
+<li>Anchor: <code>#nrcan</code></li>
+</ul>
+
+<h3 id="data-gov-cy">Cyprus: © data.gov.cy</h3>
+<ul>
+<li>Producer: Τμήμα Κτηματολογίου και Χωρομετρίας (Department of Lands and Surveys). Data: Cyprus DTM 2019 (<a href="https://www.data.gov.cy/el/dataset/ypsometria-inspire">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#data-gov-cy</code></li>
+</ul>
+
+<h3 id="cuzk">Czechia: © ČÚZK</h3>
+<ul>
+<li>Producer: cuzk.gov.cz, Land Survey Office. Data: Digital Terrain Model of the Czech Republic, 4th generation (DMR 4G) (<a href="https://geoportal.cuzk.cz/(S(rtmc0jv2tukm5cadwnkwsgd2))/Default.aspx?lng=EN&amp;mode=TextMeta&amp;side=vyskopis&amp;metadataID=CZ-CUZK-EL&amp;mapid=8&amp;menu=304">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#cuzk</code></li>
+</ul>
+
+<h3 id="klimadatastyrelsen">Denmark and Greenland: © Klimadatastyrelsen</h3>
+<ul>
+<li>Producer: Klimadatastyrelsen Danmark. Data: Danmarks Højdemodel - Terræn (<a href="https://dataforsyningen.dk/data/930">dataset</a>); Elevation model Greenland (<a href="https://dataforsyningen.dk/data/4780">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#klimadatastyrelsen</code></li>
+</ul>
+
+<h3 id="maaamet">Estonia: © maaamet.ee</h3>
+<ul>
+<li>Producer: Republic of Estonia Land and Spatial Development Board. Data: Elevation Data Estonia 1m (<a href="https://geoportaal.maaamet.ee/eng/spatial-data/elevation-data-p308.html">dataset</a>).</li>
+<li>Licence: <a href="https://geoportaal.maaruum.ee/opendata-licence">Republic of Estonia Land and Spatial Development Board opendata licence 01.01.2025</a> (<a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/ee/LICENSE.pdf">copy in Mapterhorn's source catalog</a>). Modified.</li>
+<li>Statement: Elevation data 2021-2024: Republic of Estonia Land and Spatial Development Board</li>
+<li>Anchor: <code>#maaamet</code></li>
+</ul>
+
+<h3 id="umhvorvisstovan">Faroe Islands: © Umhvørvisstovan</h3>
+<ul>
+<li>Producer: The Faroese Environment Agency, Umhvørvisstovan. Data: DTM hæddarmodell (<a href="https://www.foroyakort.fo/tak-datur-nidur/dtm-og-dsm-haeddarmodell">dataset</a>).</li>
+<li>Licence: Open Government Data, under the <a href="https://www.foroyakort.fo/um-foeroyakort/terms-and-conditions-in-english">Føroyakort terms and conditions</a> (<a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/dkfaroe/LICENSE.pdf">copy in Mapterhorn's source catalog</a>). These terms also apply to anyone you pass the data on to. Modified.</li>
+<li>Statement: Data from the Faroese Environment Agency, Umhvørvisstovan: DTM hæddarmodell</li>
+<li>Downloaded: by Mapterhorn in 2025.</li>
+<li>Anchor: <code>#umhvorvisstovan</code></li>
+</ul>
+
+<h3 id="nls">Finland: © NLS</h3>
+<ul>
+<li>Producer: National Land Survey of Finland 2025. Data: Elevation model 2 m (<a href="https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/elevation-model-2-m">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#nls</code></li>
+</ul>
+
+<h3 id="ign">France: © IGN</h3>
+<ul>
+<li>Producer: Institut national de l'information géographique et forestière (IGN). Data: RGE ALTI® 1m and 5m (<a href="https://geoservices.ign.fr/rgealti">dataset</a>); MNT LiDAR HD (<a href="https://www.data.gouv.fr/datasets/mnt-lidar-hd">dataset</a>).</li>
+<li>Licence: <a href="https://static.data.gouv.fr/resources/licence-ouverte-2-0/20260909-072646/etalab-licence-ouverte-v2.0.pdf">Licence Ouverte / Open Licence version 2.0</a>. Modified.</li>
+<li>Source: IGN - Données originales téléchargées sur <a href="https://geoservices.ign.fr/rgealti">https://geoservices.ign.fr/rgealti</a> et <a href="https://www.data.gouv.fr/datasets/mnt-lidar-hd">https://www.data.gouv.fr/datasets/mnt-lidar-hd</a>.</li>
+<li>Data dates: RGE ALTI® as downloaded by Mapterhorn in 2025; MNT LiDAR HD as downloaded by Mapterhorn in 2026 (the dataset's last update on data.gouv.fr: 2026-09-30).</li>
+<li>Anchor: <code>#ign</code></li>
+</ul>
+
+<h3 id="gdi-berlin">Germany (Berlin): © gdi.berlin.de</h3>
+<ul>
+<li>Producer: Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen Berlin. Data: Digitale Geländemodelle - ATKIS DGM (<a href="https://www.berlin.de/sen/sbw/stadtdaten/geoinformation/landesvermessung/geotopographie-atkis/dgm-digitale-gelaendemodelle/">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/zero-2-0">Datenlizenz Deutschland - Zero - Version 2.0</a>. Modified.</li>
+<li>Anchor: <code>#gdi-berlin</code></li>
+</ul>
+
+<h3 id="gdi-nw">Germany (North Rhine-Westphalia): © GDI-NW</h3>
+<ul>
+<li>Producer: Ministerium des Innern des Landes Nordrhein-Westfalen. Data: Digitales Geländemodell - Rasterweite 1 m (<a href="https://www.opengeodata.nrw.de/produkte/geobasis/hm/dgm1_tiff/dgm1_tiff/">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/zero-2-0">Datenlizenz Deutschland - Zero - Version 2.0</a>. Modified.</li>
+<li>Anchor: <code>#gdi-nw</code></li>
+</ul>
+
+<h3 id="gdi-th">Germany (Thuringia): © GDI-Th</h3>
+<ul>
+<li>Producer: © GDI-Th. Data: DGM 1 Thüringen (<a href="https://tlbg.thueringen.de/geobasisdaten/3d-informationen/digitale-gelaendemodelle#c75998">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)</a>.</li>
+<li>Source note: © GDI-Th, dl-de/by-2-0 (<a href="https://www.govdata.de/dl-de/by-2-0">https://www.govdata.de/dl-de/by-2-0</a>), <a href="https://tlbg.thueringen.de/geobasisdaten/3d-informationen/digitale-gelaendemodelle#c75998">dataset</a>; modified: hill shading and contour lines made from it.</li>
+<li>Anchor: <code>#gdi-th</code></li>
+</ul>
+
+<h3 id="geo-bremen">Germany (Bremen): © geo.bremen.de</h3>
+<ul>
+<li>Producer: Landesamt GeoInformation Bremen. Data: ATKIS - DGM1 Land Bremen (<a href="https://www.metaver.de/trefferanzeige?docuuid=2351ABA6-019D-4155-853F-76EEFC26CA52">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#geo-bremen</code></li>
+</ul>
+
+<h3 id="geosn">Germany (Saxony): © GeoSN</h3>
+<ul>
+<li>Producer: GeoSN. Data: Digitales Geländemodell (DGM1) (<a href="https://www.geodaten.sachsen.de/downloadbereich-digitale-hoehenmodelle-4851.html">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)</a>.</li>
+<li>Source note: GeoSN, dl-de/by-2-0 (<a href="https://www.govdata.de/dl-de/by-2-0">https://www.govdata.de/dl-de/by-2-0</a>), <a href="https://www.geodaten.sachsen.de/downloadbereich-digitale-hoehenmodelle-4851.html">dataset</a>; modified: hill shading and contour lines made from it.</li>
+<li>Anchor: <code>#geosn</code></li>
+</ul>
+
+<h3 id="hvbg-hessen">Germany (Hesse): © hvbg.hessen.de</h3>
+<ul>
+<li>Producer: Hessisches Ministerium für Umwelt, Klimaschutz, Landwirtschaft und Verbraucherschutz. Data: ATKIS-DGM 1 (<a href="https://www.metaver.de/trefferanzeige?docuuid=dbf48a95-b44d-48b3-a5b4-981e4c1bd8e6">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/zero-2-0">Datenlizenz Deutschland - Zero - Version 2.0</a>. Modified.</li>
+<li>Anchor: <code>#hvbg-hessen</code></li>
+</ul>
+
+<h3 id="laiv-mv">Germany (Mecklenburg-Vorpommern): © LAIV-MV</h3>
+<ul>
+<li>Producer: © GeoBasis-DE/M-V 2025. Data: Digitales Geländemodell 1m (DGM1) Mecklenburg-Vorpommern (<a href="https://www.laiv-mv.de/Geoinformation/Geobasisdaten/Gelaendemodelle/">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#laiv-mv</code></li>
+</ul>
+
+<h3 id="ldbv">Germany (Bavaria): © LDBV</h3>
+<ul>
+<li>Producer: Bayerische Vermessungsverwaltung. Data: Digitales Geländemodell 1m (DGM1) (<a href="https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dgm1">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#ldbv</code></li>
+</ul>
+
+<h3 id="lgb">Germany (Brandenburg): © LGB</h3>
+<ul>
+<li>Producer: GeoBasis-DE / LGB. Data: Digitales Geländemodell 1m Brandenburg (<a href="https://data.geobasis-bb.de/geobasis/daten/dgm/tif/">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)</a>.</li>
+<li>Source note: GeoBasis-DE / LGB, dl-de/by-2-0 (<a href="https://www.govdata.de/dl-de/by-2-0">https://www.govdata.de/dl-de/by-2-0</a>), <a href="https://data.geobasis-bb.de/geobasis/daten/dgm/tif/">dataset</a>; modified: hill shading and contour lines made from it.</li>
+<li>Anchor: <code>#lgb</code></li>
+</ul>
+
+<h3 id="lgl">Germany (Baden-Württemberg): © LGL</h3>
+<ul>
+<li>Producer: LGL, www.lgl-bw.de. Data: DGM 1 Baden-Württemberg (<a href="https://www.lgl-bw.de/Produkte/Open-Data/">dataset</a>); Baden-Württemberg DGM ALS_3 (<a href="https://www.lgl-bw.de/Produkte/3D-Produkte/Digitale-Gelaendemodelle/">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)</a>.</li>
+<li>Source note: LGL, www.lgl-bw.de, dl-de/by-2-0 (<a href="https://www.govdata.de/dl-de/by-2-0">https://www.govdata.de/dl-de/by-2-0</a>), datasets linked above; modified: hill shading and contour lines made from it.</li>
+<li>Anchor: <code>#lgl</code></li>
+</ul>
+
+<h3 id="lgln">Germany (Lower Saxony): © LGLN</h3>
+<ul>
+<li>Producer: Landesamt für Geoinformation und Landesvermessung Niedersachsen (LGLN). Data: Digitales Geländemodell 1m (DGM1) (<a href="https://www.lgln.niedersachsen.de/startseite/geodaten_karten/3d_geobasisdaten/dgm/digitale-gelandemodelle-dgm-143150.html">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#lgln</code></li>
+</ul>
+
+<h3 id="lgv">Germany (Hamburg): © LGV</h3>
+<ul>
+<li>Producer: Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung (LGV). Data: Digitales Höhenmodell Hamburg DGM 1 (<a href="https://metaver.de/trefferanzeige?docuuid=A39B4E86-15E2-4BF7-BA82-66F9913D5640">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)</a>.</li>
+<li>Source note: Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung (LGV), dl-de/by-2-0 (<a href="https://www.govdata.de/dl-de/by-2-0">https://www.govdata.de/dl-de/by-2-0</a>), <a href="https://metaver.de/trefferanzeige?docuuid=A39B4E86-15E2-4BF7-BA82-66F9913D5640">dataset</a>; modified: hill shading and contour lines made from it.</li>
+<li>Anchor: <code>#lgv</code></li>
+</ul>
+
+<h3 id="lvermgeo-sh">Germany (Schleswig-Holstein): © LVermGeo SH</h3>
+<ul>
+<li>Producer: © GeoBasis-DE/LVermGeo SH/CC BY 4.0. Data: DGM 1 Schleswig-Holstein (<a href="https://geodaten.schleswig-holstein.de/gaialight-sh/_apps/dladownload/dl-dgm1.html">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#lvermgeo-sh</code></li>
+</ul>
+
+<h3 id="lvermgeorp">Germany (Rhineland-Palatinate): © LVermGeoRP</h3>
+<ul>
+<li>Producer: ©GeoBasis-DE / LVermGeoRP 2025. Data: Digitales Geländemodell Gitterweite 1 m (<a href="https://lvermgeo.rlp.de/geodaten-geoshop/open-data">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)</a>.</li>
+<li>Source note: ©GeoBasis-DE / LVermGeoRP 2025, dl-de/by-2-0 (<a href="https://www.govdata.de/dl-de/by-2-0">https://www.govdata.de/dl-de/by-2-0</a>), <a href="https://lvermgeo.rlp.de/geodaten-geoshop/open-data">dataset</a>; modified: hill shading and contour lines made from it.</li>
+<li>Anchor: <code>#lvermgeorp</code></li>
+</ul>
+
+<h3 id="lvgl-sl">Germany (Saarland): © LVGL-SL</h3>
+<ul>
+<li>Producer: GeoBasis DE/LVGL-SL 2025. Data: DGM 1 Saarland (<a href="https://www.shop.lvgl.saarland.de/cloud/index.php/s/wWELJP3D5aRsrqi?path=%2FOD_DGM1_tiff_LK">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)</a>.</li>
+<li>Source note: GeoBasis DE/LVGL-SL 2025, dl-de/by-2-0 (<a href="https://www.govdata.de/dl-de/by-2-0">https://www.govdata.de/dl-de/by-2-0</a>), <a href="https://www.shop.lvgl.saarland.de/cloud/index.php/s/wWELJP3D5aRsrqi?path=%2FOD_DGM1_tiff_LK">dataset</a>; modified: hill shading and contour lines made from it.</li>
+<li>Anchor: <code>#lvgl-sl</code></li>
+</ul>
+
+<h3 id="sachsen-anhalt">Germany (Saxony-Anhalt): © Sachsen-Anhalt</h3>
+<ul>
+<li>Producer: Landesamt für Vermessung und Geoinformation Sachsen-Anhalt (LVermGeo). Data: DGM - Digitales Geländemodell (<a href="https://www.lvermgeo.sachsen-anhalt.de/de/gdp-dgm-dom-lsa.html">dataset</a>).</li>
+<li>Licence: <a href="https://www.govdata.de/dl-de/by-2-0">Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)</a>.</li>
+<li>Source note: Landesamt für Vermessung und Geoinformation Sachsen-Anhalt (LVermGeo), dl-de/by-2-0 (<a href="https://www.govdata.de/dl-de/by-2-0">https://www.govdata.de/dl-de/by-2-0</a>), <a href="https://www.lvermgeo.sachsen-anhalt.de/de/gdp-dgm-dom-lsa.html">dataset</a>; modified: hill shading and contour lines made from it.</li>
+<li>Anchor: <code>#sachsen-anhalt</code></li>
+</ul>
+
+<h3 id="natturufraedistofnun">Iceland: © Náttúrufræðistofnun</h3>
+<ul>
+<li>Producer: Natural Science Institute of Iceland. Data: ÍslandsDEM útgáfa 1.0 (<a href="https://gatt.lmi.is/geonetwork/srv/eng/catalog.search#/metadata/e6712430-a63c-4ae5-9158-c89d16da6361">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#natturufraedistofnun</code></li>
+</ul>
+
+<h3 id="aster">Israel: © Aster</h3>
+<ul>
+<li>Producer: ASTER GDEM courtesy of METI and NASA processed by 4cast LTD using VTbuilder. Data: 10 meter Digital Elevation Model (DEM) of Israel (<a href="https://www.jspacesystems.or.jp/ersdac/GDEM/E/">ASTER GDEM</a>).</li>
+<li>Licence: ASTER GDEM Public Domain. Modified.</li>
+<li>Anchor: <code>#aster</code></li>
+</ul>
+
+<h3 id="ingv">Italy: © INGV</h3>
+<ul>
+<li>Producer: Istituto Nazionale di Geofisica e Vulcanologia (INGV). Data: TINITALY, a digital elevation model of Italy with a 10 meters cell size (Version 1.1) (<a href="https://tinitaly.pi.ingv.it/Download_Area1_1.html">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#ingv</code></li>
+</ul>
+
+<h3 id="provinz-bz">Italy (South Tyrol): © provinz.bz.it</h3>
+<ul>
+<li>Producer: Amt für Landesplanung und Kartografie, Autonome Provinz Bozen. Data: Digitales Geländemodell (DGM 2,5m) (<a href="https://natur-raum.provinz.bz.it/de/digitale-hohenmodelle">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Modified.</li>
+<li>Anchor: <code>#provinz-bz</code></li>
+</ul>
+
+<h3 id="regione-lombardia">Italy (Lombardy): © Regione Lombardia</h3>
+<ul>
+<li>Producer: Regione Lombardia. Data: DTM 5X5 - Modello digitale del terreno (ed. 2015) (<a href="https://geodati.gov.it/geoportale/eng/metadata-search-results?keyword=dfc98d60-5f02-4a2b-8113-5ad24cc53a9c">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#regione-lombardia</code></li>
+</ul>
+
+<h3 id="regione-piemonte">Italy (Piedmont): © Regione Piemonte</h3>
+<ul>
+<li>Producer: Regione Piemonte - A1613B - Sistema informativo territoriale e ambientale. Data: RIPRESA AEREA ICE 2009-2011 - DTM 5 (<a href="https://www.geoportale.piemonte.it/geonetwork/srv/api/records/r_piemon:224de2ac-023e-441c-9ae0-ea493b217a8e">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#regione-piemonte</code></li>
+</ul>
+
+<h3 id="regione-siciliana">Italy (Sicily): © Regione Siciliana</h3>
+<ul>
+<li>Producer: Regione Siciliana - Assessorato del Territorio e dell'Ambiente - Area 2 Interdipartimentale - Nodo Regionale S.I.T.R. Data: Modello digitale del terreno (MDT) 2m - Volo ATA 2012 2013 (<a href="https://www.sitr.regione.sicilia.it/geoportale/it/Metadata/Details/946">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#regione-siciliana</code></li>
+</ul>
+
+<h3 id="sardegna">Italy (Sardinia): © sardegna.it</h3>
+<ul>
+<li>Producer: Regione Autonoma della Sardegna. Data: DTM e DSM passo 1 m fascia costiera 2008 (<a href="https://webgis2.regione.sardegna.it/geonetwork/srv/ita/catalog.search#/metadata/R_SARDEG:BFPNM">dataset</a>); DTM e DSM passo 1 metro dei centri urbani interni della Sardegna volo 2013 (<a href="https://webgis2.regione.sardegna.it/geonetwork/srv/ita/catalog.search#/metadata/R_SARDEG:7f606501-8ef8-4fa0-99ad-54811f370308">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#sardegna</code></li>
+</ul>
+
+<h3 id="sct">Italy (Aosta Valley): © SCT</h3>
+<ul>
+<li>Producer: Regione Autonoma Valle d'Aosta. Source: Dati estratti dal Modello Digitale del Terreno (DTM) della Regione Autonoma Valle d'Aosta (<a href="https://geoportale.regione.vda.it/download/dtm/">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#sct</code></li>
+</ul>
+
+<h3 id="tn">Italy (Trentino): © tn.it</h3>
+<ul>
+<li>Producer: Provincia Autonoma di Trento - Ufficio Sistemi Informativi - Servizio autorizzazioni e valutazioni ambientali. Data: LiDAR PAT 2014 integrato con voli 2018 ed il LiDAR 2011 di Campolongo (<a href="http://www.territorio.provincia.tn.it/portal/server.pt?open=514&amp;objID=23954&amp;mode=2">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a> (licence URI: <a href="https://creativecommons.org/licenses/by/2.5/">https://creativecommons.org/licenses/by/2.5/</a>). Modified.</li>
+<li>Anchor: <code>#tn</code></li>
+</ul>
+
+<h3 id="gsi">Japan: © GSI</h3>
+<ul>
+<li>Producer: 国土交通省国土地理院 (Geospatial Information Authority of Japan, GSI). Data: 基盤地図情報（数値標高モデル） (Fundamental Geospatial Data, digital elevation model) (<a href="https://service.gsi.go.jp/kiban/app/">dataset</a>).</li>
+<li>Licence: <a href="https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html">国土地理院コンテンツ利用規約</a> (GSI Content Terms of Use; <a href="https://www.gsi.go.jp/LAW/2930-meizi.html">how to state the source</a>). Mapterhorn lists the Survey Act approval it obtained: 測量法に基づく国土地理院長承認（使用）R 8JHs 131.</li>
+<li>Source: 基盤地図情報（数値標高モデル）（国土地理院）を加工して作成 (made by processing GSI's Fundamental Geospatial Data, digital elevation model).</li>
+<li>Anchor: <code>#gsi</code></li>
+</ul>
+
+<h3 id="lgia">Latvia: © LGIA</h3>
+<ul>
+<li>Producer: Latvijas Ģeotelpiskās informācijas aģentūra. Data: Digital terrain model (<a href="https://www.lgia.gov.lv/en/Digit%C4%81lais%20reljefa%20modelis">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#lgia</code></li>
+</ul>
+
+<h3 id="act">Luxembourg: © ACT</h3>
+<ul>
+<li>Producer: Administration du cadastre et de la topographie Luxembourg. Data: LiDAR 2019 - Modèle numérique de terrain (MNT) (<a href="https://data.public.lu/fr/datasets/lidar-2019-modele-numerique-de-terrain-mnt/#/information">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Modified.</li>
+<li>Anchor: <code>#act</code></li>
+</ul>
+
+<h3 id="ahn">Netherlands (incl. Caribbean Netherlands): © AHN.nl</h3>
+<ul>
+<li>Producer: AHN.nl. Data: Actueel Hoogtebestand Nederland, AHN5 5m (<a href="https://www.ahn.nl/dataroom">dataset</a>); Saba, St. Eustatius and Bonaire, 0.5 m (<a href="https://www.beeldmateriaal.nl/dataroom-caribisch-nederland">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#ahn</code></li>
+</ul>
+
+<h3 id="linz">New Zealand: © LINZ</h3>
+<ul>
+<li>Producer: Toitū Te Whenua Land Information New Zealand (LINZ). Data: New Zealand LiDAR 1m DEM (<a href="https://www.linz.govt.nz/products-services/data/types-linz-data/elevation-data/access-elevation-data">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#linz</code></li>
+</ul>
+
+<h3 id="kartverket">Norway: © Kartverket</h3>
+<ul>
+<li>Producer: Kartverket. Data: Terrengmodellar (DTM) (<a href="https://www.kartverket.no/api-og-data/terrengdata">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#kartverket</code></li>
+</ul>
+
+<h3 id="npolar">Norway (Svalbard): © npolar.no</h3>
+<ul>
+<li>Producer: Norwegian Polar Institute. Data: Terrengmodell Svalbard (S0 Terrengmodell) (<a href="https://data.npolar.no/dataset/dce53a47-c726-4845-85c3-a65b46fe2fea">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#npolar</code></li>
+</ul>
+
+<h3 id="gugik">Poland: © GUGiK</h3>
+<ul>
+<li>Producer: Head Office of Geodesy and Cartography (GUGiK), National Geodetic and Cartographic Resource (PZGiK), Poland. Data: Numeryczny Model Terenu 1 m and 5 m (<a href="https://www.geoportal.gov.pl/">geoportal.gov.pl</a>).</li>
+<li>Licence: Open Government Data (Art. 40a. geod. i kartogr.), as given by Mapterhorn (<a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/pl1/LICENSE.pdf">copy in Mapterhorn's source catalog</a>). Art. 40c(3) of the Polish Geodetic and Cartographic Law asks users to state the source of the material. Modified.</li>
+<li>Source: Head Office of Geodesy and Cartography (GUGiK), National Geodetic and Cartographic Resource (PZGiK), Poland – Numeryczny Model Terenu.</li>
+<li>Anchor: <code>#gugik</code></li>
+</ul>
+
+<h3 id="dgt">Portugal: © DGT</h3>
+<ul>
+<li>Producer: Direção-Geral do Território. Data: Digital Elevation Models of mainland Portugal (<a href="https://cdd.dgterritorio.gov.pt/dgt-fe/catalogos/colecoes?filter=LiDAR+-+Modelos+Digitais+do+Relevo&amp;language=en">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#dgt</code></li>
+</ul>
+
+<h3 id="madeira">Portugal (Madeira): © madeira.gov.pt</h3>
+<ul>
+<li>Producer: Instituto Geográfico Português. Data: Modelo Digital do Terreno (MDT) da Ilha da Madeira (<a href="https://catalogo-irig.madeira.gov.pt/geonetwork/srv/eng/catalog.search#/metadata/74238358-6eee-45e1-a8fa-3a518321d4ba">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#madeira</code></li>
+</ul>
+
+<h3 id="ancpi">Romania: © ANCPI</h3>
+<ul>
+<li>Producer: Agenția Națională de Cadastru și Publicitate Imobiliară (ANCPI). Data: LAKI II MNT 0.5m (<a href="https://geoportal.ancpi.ro/portal/apps/webappviewer/index.html?id=3f34ee5af71c400396dda574f0d53274">dataset</a>).</li>
+<li>Licence: <a href="https://data.gov.ro/base/images/logoinst/OGL-ROU-1.0.pdf">Romanian Open Government License v1.0 (OGL-ROU-1.0)</a>, as adapted by ANCPI for LAKI II MNT (<a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/ro/LICENSE.pdf">copy in Mapterhorn's source catalog</a>). Modified.</li>
+<li>Statement: Date realizate de ANCPI (<a href="https://www.geoportal.gov.ro">www.geoportal.gov.ro</a>)</li>
+<li>Anchor: <code>#ancpi</code></li>
+</ul>
+
+<h3 id="nla">Rwanda: © NLA</h3>
+<ul>
+<li>Producer: the National Land Authority (NLA), Water and Sanitation Corporation (WASAC) Ltd., Rwanda through UNDP, EMD, and windPRO. Data: Rwanda 10m Digital Elevation Model (<a href="https://github.com/WASAC/rwanda-dem">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#nla</code></li>
+</ul>
+
+<h3 id="ugkk-sr">Slovakia: © ÚGKK SR</h3>
+<ul>
+<li>Producer: ÚGKK SR. Data: DMR v 5.0 (<a href="https://geoportal.gov.sk/gallery/datasets/detail/c310bf1e-68a0-43b9-9955-c7dad13a93aa">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#ugkk-sr</code></li>
+</ul>
+
+<h3 id="arso">Slovenia: © ARSO</h3>
+<ul>
+<li>Producer: Slovenian Environment Agency (ARSO). Data: DMR - digitalni model reliefa (<a href="http://www.evode.gov.si/index.php?id=87">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#arso</code></li>
+</ul>
+
+<h3 id="scne">Spain: © scne.es</h3>
+<ul>
+<li>Producer: scne.es. Data: MDT02 (MDT02-cob2 2015-2021 CC-BY 4.0 scne.es), MDT05 (CC-BY 4.0 scne.es 2025) and MDT50 (CC-BY 4.0 scne.es 2022-2025) (<a href="https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-terreno-mdt02-segunda-cobertura">MDT02</a>, <a href="https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-terreno-mdt05-primera-cobertura">MDT05</a>, <a href="https://centrodedescargas.cnig.es/CentroDescargas/lidar-tercera-cobertura">MDT50</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified.</li>
+<li>Anchor: <code>#scne</code></li>
+</ul>
+
+<h3 id="lantmateriet">Sweden: © Lantmäteriet</h3>
+<ul>
+<li>Producer: Lantmäteriet. Data: Markhöjdmodell Nedladdning (<a href="https://www.lantmateriet.se/sv/geodata/vara-produkter/produktlista/markhojdmodell-nedladdning/">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Modified.</li>
+<li>Anchor: <code>#lantmateriet</code></li>
+</ul>
+
+<h3 id="kanton-zurich">Switzerland (Zurich): © Kanton Zürich</h3>
+<ul>
+<li>Producer: Kanton Zürich, Amt für Raumentwicklung, Abteilung Geoinformation. Data: DTM Kanton Zürich (<a href="https://data.stadt-zuerich.ch/dataset/ktzh_digitales_terrainmodell__dtm__2021_bis_2022__ogd_">dataset</a>).</li>
+<li>Licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Modified.</li>
+<li>Anchor: <code>#kanton-zurich</code></li>
+</ul>
+
+<h3 id="swisstopo">Switzerland: © swisstopo</h3>
+<ul>
+<li>Producer: Federal Office of Topography swisstopo. Data: swissALTI3D (<a href="https://www.swisstopo.admin.ch/en/height-model-swissalti3d">dataset</a>).</li>
+<li>Licence: Open Government Data (<a href="https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices">swisstopo terms of use</a>). Modified.</li>
+<li>Anchor: <code>#swisstopo</code></li>
+</ul>
+
+<h3 id="moi">Taiwan: © MOI</h3>
+<ul>
+<li>Producer: Department of Land Administration, MOI. Data: 2024 edition of the 20-meter grid digital terrain model Taiwan (<a href="https://data.gov.tw/en/datasets/169807">dataset</a>).</li>
+<li>Licence: <a href="https://data.gov.tw/license">Open Government Data License, version 1.0</a>. Modified.</li>
+<li>Statement:<br>Department of Land Administration, MOI 2024 edition of the 20-meter grid digital terrain model Taiwan<br>The Open Data is made available to the public under the Open Government Data License, User can make use of it when complying to the condition and obligation of its terms.<br>Open Government Data License: <a href="https://data.gov.tw/license">https://data.gov.tw/license</a></li>
+<li>Anchor: <code>#moi</code></li>
+</ul>
+
+<h3 id="environment-agency">United Kingdom (England): © Environment Agency</h3>
+<ul>
+<li>Producer: © Environment Agency. Data: LIDAR Composite Digital Terrain Model (DTM) - 1m (<a href="https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc">dataset</a>).</li>
+<li>Licence: <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Modified.</li>
+<li>Statement: Contains public sector information licensed under the Open Government Licence v3.0.</li>
+<li>Anchor: <code>#environment-agency</code></li>
+</ul>
+
+<h3 id="gi-sat">United Kingdom (Scotland): © GI-SAT</h3>
+<ul>
+<li>Producer: Scottish Government. Data: LiDAR for Scotland Phase 1 - DTM (<a href="https://www.spatialdata.gov.scot/geonetwork/srv/eng/catalog.search#/metadata/40017f89-2857-49cb-a913-e0784f250769">dataset</a>).</li>
+<li>Licence: <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Modified.</li>
+<li>Statement: Contains public sector information licensed under the Open Government Licence v3.0.</li>
+<li>Anchor: <code>#gi-sat</code></li>
+</ul>
+
+<h3 id="gov-wales">United Kingdom (Wales): © gov.wales</h3>
+<ul>
+<li>Producer: Welsh Government and NRW. Data: Wales DTM 1m (<a href="https://datamap.gov.wales/maps/lidar-data-download/">dataset</a>).</li>
+<li>Licence: <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Modified.</li>
+<li>Statement: Contains public sector information licensed under the Open Government Licence v3.0.</li>
+<li>Anchor: <code>#gov-wales</code></li>
+</ul>
+
+<h3 id="usgs">United States: © USGS</h3>
+<ul>
+<li>Producer: U.S. Geological Survey. Data: 1 meter and 1/3rd arc-second Digital Elevation Models (DEMs) - USGS National Map 3DEP Downloadable Data Collection (<a href="https://www.sciencebase.gov/catalog/item/543e6b86e4b0fd76af69cf4c">1 m</a>, <a href="https://www.sciencebase.gov/catalog/item/4f70aa9fe4b058caae3f8de5">1/3 arc-second</a>).</li>
+<li>Licence: Public Domain (U.S. Government Work) (<a href="https://www.usgs.gov/information-policies-and-instructions/crediting-usgs">crediting USGS</a>). Modified.</li>
+<li>Anchor: <code>#usgs</code></li>
+</ul>
+
+<h2 id="style-and-icons">Map style and icons in the app</h2>
+<ul>
+<li><strong>Icons (sprite):</strong> the OpenFreeMap sprite, MIT License, Copyright (c) 2023 Zsolt Ero (<a href="https://github.com/hyperknot/openfreemap-styles">openfreemap-styles</a>, <a href="https://github.com/hyperknot/openfreemap/blob/main/LICENSE.md">licence</a>). Its point-of-interest icons are Maki icons, CC0 1.0.</li>
+<li><strong>Style:</strong> a few style rules are adapted from <a href="https://github.com/openmaptiles/osm-bright-gl-style">OSM Bright</a> © OpenMapTiles, design licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (<a href="https://github.com/openmaptiles/osm-bright-gl-style/blob/master/LICENSE.md">licence details</a>). We changed them.</li>
+<li><strong>Font glyphs:</strong> Noto Sans, Copyright 2022 The Noto Project Authors, licensed under the <a href="https://openfontlicense.org/">SIL Open Font License, Version 1.1</a>. The full licence text ships with the app.</li>
+</ul>
+
+<h2 id="no-endorsement">No endorsement</h2>
+<p>Naming these sources does not mean that Copernicus, the European Union, ESA, DLR, Airbus or any other data producer or licensor named on this page endorses Steps GPS Route or its developer.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Questions about these credits: see the contact details in the <a href="https://elibukin.github.io/steps/privacy-policy.html">privacy policy</a> (section "Contact").</p>
+</main>
+</body>
+</html>
