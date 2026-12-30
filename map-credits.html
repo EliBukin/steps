@@ -27,14 +27,14 @@
 <ul>
 <li><strong>App:</strong> Steps GPS Route</li>
 <li><strong>Developer:</strong> bukin</li>
-<li><strong>Updated 2026-12-19</strong></li>
+<li><strong>Updated 2026-12-30</strong></li>
 </ul>
 
 <h2 id="intro">About this page</h2>
 <p>Steps GPS Route shows maps in two ways:</p>
 <ul>
 <li><strong>Online map:</strong> vector tiles from OpenFreeMap (OpenStreetMap data, OpenMapTiles schema), with hill shading made from Mapterhorn's terrain tiles (<code>tiles.mapterhorn.com</code>).</li>
-<li><strong>Offline map packs:</strong> 4,048 packs (map version v2026-11), free for anyone at <a href="https://maps.eli-bukin.com/maps2.json">https://maps.eli-bukin.com/maps2.json</a>. Each pack has a vector PMTiles file (map data) and a terrain PMTiles file (elevation).</li>
+<li><strong>Offline map packs:</strong> 3,960 packs (map version v2026-11), free for anyone at <a href="https://maps.eli-bukin.com/maps2.json">https://maps.eli-bukin.com/maps2.json</a>. Each pack has a vector PMTiles file (map data) and a terrain PMTiles file (elevation).</li>
 </ul>
 <p>The map credit in the app (the (i) button) lists the sources of each map. In the offline map lists from 2026-12-19 on, each terrain credit links to its own section below, and the OpenStreetMap and OpenMapTiles credits link to those projects' own pages. Maps installed earlier, and the online map, link their terrain credits to Mapterhorn's list. This page gives each source's licence and any wording its licence requires.</p>
 
@@ -43,7 +43,7 @@
 <ul>
 <li><strong>Licence:</strong> OpenStreetMap data is available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>.</li>
 <li><strong>The OpenStreetMap layers are a Derivative Database.</strong> The OpenStreetMap layers in the vector PMTiles files of the offline packs are a Derivative Database made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. The same files also hold a contour layer made from the terrain. It is not under the ODbL and keeps its sources' licences: each file is a Collective Database in the ODbL's sense. The maps the app draws from them are Produced Works that contain information from OpenStreetMap, made available under the ODbL.</li>
-<li><strong>Where to get them:</strong> all 4,048 packs are free for anyone. The list with download links is <a href="https://maps.eli-bukin.com/maps2.json">https://maps.eli-bukin.com/maps2.json</a> (map version v2026-11).</li>
+<li><strong>Where to get them:</strong> all 3,960 packs are free for anyone. The list with download links is <a href="https://maps.eli-bukin.com/maps2.json">https://maps.eli-bukin.com/maps2.json</a> (map version v2026-11).</li>
 <li><strong>How they are made:</strong> each vector file is built with <a href="https://github.com/onthegomap/planetiler">Planetiler</a> (OpenMapTiles profile) from OpenStreetMap data. Two outdoor layers are added (tracks and paths, and waterways), plus contour lines made from the pack's terrain.</li>
 <li><strong>Also used (courtesy, no licence duty):</strong> the low-zoom land, sea and boundary shapes come from <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> (public domain), as in Planetiler's OpenMapTiles profile; some area names in the map list come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0).</li>
 <li><strong>Terrain is not under the ODbL.</strong> The terrain PMTiles files, and the contour lines and hill shading made from them, are <strong>not</strong> under the ODbL. This includes the contour layer inside the vector files. They stay under the licences of their sources. See <a href="#mapterhorn">Mapterhorn</a>, <a href="#copernicus">Copernicus</a> and <a href="#terrain-sources">the other terrain sources</a>.</li>
@@ -60,7 +60,7 @@
 <p><strong>Terrain modified: hill shading and contour lines made from it.</strong></p>
 
 <h2 id="copernicus">© Copernicus</h2>
-<p>Most packs (4,015) and the online hill shading use the Copernicus DEM GLO-30 (Copernicus WorldDEM-30), under the <a href="https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf">Licence for Copernicus DEM instance COP-DEM-GLO-30-F Global 30m Full, Free &amp; Open</a> (<a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/glo30/LICENSE.pdf">copy in Mapterhorn's source catalog</a>).</p>
+<p>Most packs (3,927) and the online hill shading use the Copernicus DEM GLO-30 (Copernicus WorldDEM-30), under the <a href="https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf">Licence for Copernicus DEM instance COP-DEM-GLO-30-F Global 30m Full, Free &amp; Open</a> (<a href="https://github.com/mapterhorn/mapterhorn/blob/main/source-catalog/glo30/LICENSE.pdf">copy in Mapterhorn's source catalog</a>).</p>
 <p>Source notice (Article 6(a)):</p>
 <blockquote><p>© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p></blockquote>
 <p>The terrain was modified (hill shading and contour lines made from it). Notice under Article 6(b):</p>
